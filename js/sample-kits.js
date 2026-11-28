@@ -27,21 +27,21 @@
 
   var SWATCH = {
     truegrain: {
-      'New England Birch': 'images/truegrain_swatches/new_england_birch.jpg',
-      'Coastal Driftwood': 'images/truegrain_swatches/coastal_driftwood.jpg',
-      'Aged Oak': 'images/truegrain_swatches/aged_oak.jpg',
-      'Embered Taupe': 'images/truegrain_swatches/embered_taupe.jpg',
-      'Royal IPE': 'images/truegrain_swatches/royal_ipe.jpg',
-      'Tropical Walnut': 'images/truegrain_swatches/tropical_walnut.jpg'
+      'New England Birch': 'images/truegrain_swatches/new_england_birch.webp',
+      'Coastal Driftwood': 'images/truegrain_swatches/coastal_driftwood.webp',
+      'Aged Oak': 'images/truegrain_swatches/aged_oak.webp',
+      'Embered Taupe': 'images/truegrain_swatches/embered_taupe.webp',
+      'Royal IPE': 'images/truegrain_swatches/royal_ipe.webp',
+      'Tropical Walnut': 'images/truegrain_swatches/tropical_walnut.webp'
     },
     legacy: {
-      'Driftwood': 'images/deck_swatches/driftwood.jpg',
-      'Khaki': 'images/deck_swatches/khaki.jpg',
-      'Hazelnut': 'images/deck_swatches/hazelnut.jpg',
-      'Beachwood': 'images/deck_swatches/beachwood.jpg',
-      'Chestnut': 'images/deck_swatches/chestnut.jpg',
-      'Redwood': 'images/deck_swatches/redwood.jpg',
-      'Slate': 'images/deck_swatches/slate.jpg'
+      'Driftwood': 'images/deck_swatches/driftwood.webp',
+      'Khaki': 'images/deck_swatches/khaki.webp',
+      'Hazelnut': 'images/deck_swatches/hazelnut.webp',
+      'Beachwood': 'images/deck_swatches/beachwood.webp',
+      'Chestnut': 'images/deck_swatches/chestnut.webp',
+      'Redwood': 'images/deck_swatches/redwood.webp',
+      'Slate': 'images/deck_swatches/slate.webp'
     },
     porch: {
       'Driftwood': 'images/porch_swatches/driftwood.jpg',

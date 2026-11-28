@@ -21,21 +21,21 @@
   // Image and cross-page paths are written relative to a product page (../).
   var SWATCH = {
     truegrain: {
-      'New England Birch': '../images/truegrain_swatches/new_england_birch.jpg',
-      'Aged Oak': '../images/truegrain_swatches/aged_oak.jpg',
-      'Coastal Driftwood': '../images/truegrain_swatches/coastal_driftwood.jpg',
-      'Embered Taupe': '../images/truegrain_swatches/embered_taupe.jpg',
-      'Royal IPE': '../images/truegrain_swatches/royal_ipe.jpg',
-      'Tropical Walnut': '../images/truegrain_swatches/tropical_walnut.jpg'
+      'New England Birch': '../images/truegrain_swatches/new_england_birch.webp',
+      'Aged Oak': '../images/truegrain_swatches/aged_oak.webp',
+      'Coastal Driftwood': '../images/truegrain_swatches/coastal_driftwood.webp',
+      'Embered Taupe': '../images/truegrain_swatches/embered_taupe.webp',
+      'Royal IPE': '../images/truegrain_swatches/royal_ipe.webp',
+      'Tropical Walnut': '../images/truegrain_swatches/tropical_walnut.webp'
     },
     legacy: {
-      'Driftwood': '../images/deck_swatches/driftwood.jpg',
-      'Khaki': '../images/deck_swatches/khaki.jpg',
-      'Beachwood': '../images/deck_swatches/beachwood.jpg',
-      'Hazelnut': '../images/deck_swatches/hazelnut.jpg',
-      'Chestnut': '../images/deck_swatches/chestnut.jpg',
-      'Redwood': '../images/deck_swatches/redwood.jpg',
-      'Slate': '../images/deck_swatches/slate.jpg'
+      'Driftwood': '../images/deck_swatches/driftwood.webp',
+      'Khaki': '../images/deck_swatches/khaki.webp',
+      'Beachwood': '../images/deck_swatches/beachwood.webp',
+      'Hazelnut': '../images/deck_swatches/hazelnut.webp',
+      'Chestnut': '../images/deck_swatches/chestnut.webp',
+      'Redwood': '../images/deck_swatches/redwood.webp',
+      'Slate': '../images/deck_swatches/slate.webp'
     }
   };
 
@@ -44,7 +44,7 @@
       key: 'truegrain',
       name: 'TrueGrain Deck™',
       eyebrow: 'Your match',
-      hero: '../images/truegrain_swatches/tropical_walnut.jpg',
+      hero: '../images/truegrain_swatches/tropical_walnut.webp',
       heroAlt: 'TrueGrain Deck PVC decking color swatch',
       page: '../pages/truegrain-deck.html',
       samplesCross: '../pages/truegrain-deck.html#samples'
@@ -53,7 +53,7 @@
       key: 'legacy',
       name: 'Legacy PVC Decking',
       eyebrow: 'Your match',
-      hero: '../images/deck_swatches/driftwood.jpg',
+      hero: '../images/deck_swatches/driftwood.webp',
       heroAlt: 'Legacy PVC Decking color swatch',
       page: '../pages/legacy-pvc-decking.html',
       samplesCross: '../pages/legacy-pvc-decking.html#samples'
