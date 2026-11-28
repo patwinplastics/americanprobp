@@ -81,7 +81,7 @@
         blurb:
           'Across Western New York and the Finger Lakes, ' +
           '<strong>Genesee Reserve Supply</strong> is our authorized ' +
-          'two-step wholesale distributor for porch flooring. They supply ' +
+          'two step wholesale distributor for porch flooring. They supply ' +
           'American Pro from both Rochester and Buffalo branches and ' +
           'route it through their independent lumberyard network ' +
           'across the region.',
@@ -129,7 +129,7 @@
           '<strong>Stonewood Products</strong> is our authorized dealer ' +
           'for American Pro Legacy PVC decking. They sell decking at the ' +
           'Harwich flagship and the Mashpee store, and ship nationally ' +
-          'through their online team. Family-run, building-products people ' +
+          'through their online team. Family run, building products people ' +
           'serving the Cape since 1997.',
         primary: { label: 'Call Stonewood Harwich 508-430-5020', href: 'tel:15084305020' },
         secondary: { label: 'Visit stonewoodproducts.com', href: 'https://www.stonewoodproducts.com', external: true },

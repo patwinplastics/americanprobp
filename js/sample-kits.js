@@ -144,7 +144,7 @@
       id: 'modern-neutrals',
       category: 'decking',
       name: 'Modern Neutrals',
-      tagline: 'Taupe, tan, and sand tones for transitional homes and earth-tone siding.',
+      tagline: 'Taupe, tan, and sand tones for transitional homes and earth tone siding.',
       audience: 'Tan and taupe exteriors',
       page: 'legacy-pvc-decking',
       lines: ['legacy', 'truegrain'],
@@ -204,7 +204,7 @@
       category: 'decking',
       name: 'Full Legacy Palette',
       tagline: 'All seven Legacy PVC solid colors side by side, from Driftwood to Slate.',
-      audience: 'Comparing the full solid-color range',
+      audience: 'Comparing the full solid color range',
       page: 'legacy-pvc-decking',
       lines: ['legacy'],
       colors: {
@@ -221,7 +221,7 @@
       id: 'porch-coastal-greys',
       category: 'porch',
       name: 'Porch Coastal Greys',
-      tagline: 'Driftwood, Slate, and Beachwood tongue-and-groove boards in both thicknesses.',
+      tagline: 'Driftwood, Slate, and Beachwood tongue and groove boards in both thicknesses.',
       audience: 'White, grey, and blue exteriors',
       page: 'porch',
       colors: { porch: ['Driftwood', 'Slate', 'Beachwood'] },
@@ -233,8 +233,8 @@
       id: 'porch-warm-woods',
       category: 'porch',
       name: 'Porch Warm Woods',
-      tagline: 'Tuscany, Chestnut, and Redwood tongue-and-groove boards in both thicknesses.',
-      audience: 'Painted-wood porches going maintenance-free',
+      tagline: 'Tuscany, Chestnut, and Redwood tongue and groove boards in both thicknesses.',
+      audience: 'Painted wood porches going maintenance free',
       page: 'porch',
       colors: { porch: ['Tuscany', 'Chestnut', 'Redwood'] },
       thickness: ['3/4', '1'],
@@ -528,7 +528,7 @@
     notice.setAttribute('role', 'status');
     notice.innerHTML =
       '<span class="kit-notice__badge">Kit loaded</span>' +
-      '<p><b>' + esc(kit.name) + '</b> (' + pieceCount(kit) + ' pieces) is pre-selected below. ' +
+      '<p><b>' + esc(kit.name) + '</b> (' + pieceCount(kit) + ' pieces) is pre selected below. ' +
       'Add or remove anything you like, then fill in your shipping details.' +
       (thick ? ' One piece per color in each thickness: ' + esc(thick) + '.' : '') +
       (kit.extras && kit.extras.length ? ' Both boards ship in the Grooved for InvisiClip profile with a clip and rail section.' : '') +

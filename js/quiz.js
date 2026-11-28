@@ -88,7 +88,7 @@
     heat_tg: 'Cool underfoot and capped on four sides to shrug off heat, fade, and weather.',
     heat_lg: 'Solid, capped PVC that runs cool and resists heat cycling year after year.',
     price: 'The value workhorse: same PVC chemistry in classic solid colors at a friendlier price.',
-    ease: 'Installer friendly: top-fasten or hidden-clip ready and Pro Plug compatible.'
+    ease: 'Installer friendly: top fasten or hidden clip ready and Pro Plug compatible.'
   };
 
   // Bullet pools keyed by question then answer, gated by which line won.
@@ -101,12 +101,12 @@
     },
     2: {
       look:  { win: 'truegrain', text: 'Six hardwood tones from birch to ipe, laminated for depth.' },
-      heat:  { win: 'either',    tg: 'Capped cellular PVC runs cooler than composite in summer sun.', lg: 'Solid PVC extrusion with a cool-touch surface in real heat.' },
+      heat:  { win: 'either',    tg: 'Capped cellular PVC runs cooler than composite in summer sun.', lg: 'Solid PVC extrusion with a cool touch surface in real heat.' },
       price: { win: 'legacy',    text: 'Cellular PVC value without cutting corners on chemistry.' },
       ease:  { win: 'legacy',    text: 'Solid Edge, Grooved Edge, or InvisiClip profile: face screws, side clips, or rails.' }
     },
     1: {
-      wood:      { win: 'either', text: 'A no-splinter, no-sealing upgrade over the wood you’re removing.' },
+      wood:      { win: 'either', text: 'A no splinter, no sealing upgrade over the wood you’re removing.' },
       composite: { win: 'either', text: 'No organic fill to stain, mold, or fade like composite.' },
       pvc:       { win: 'either', text: 'A clean color and realism step up from older PVC boards.' },
       newbuild:  { win: 'either', text: 'Preview it on your plans in the 3D Deck Builder before you order.' }
