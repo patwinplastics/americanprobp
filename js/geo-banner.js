@@ -69,20 +69,20 @@
       ],
       banner: {
         headline: 'Looking for porch in the Genesee region?',
-        subtext: 'Genesee Reserve Supply stocks American Pro porch flooring in Rochester &amp; Buffalo.',
+        subtext: 'Genesee Reserve Supply is the American Pro porch flooring distributor in Rochester &amp; Buffalo.',
         ctaLabel: 'See where to buy',
         ctaHrefRel: 'pages/porch.html#where-to-buy',
         theme: 'gold'
       },
       callout: {
         slot: '[data-geo-porch-callout]',
-        eyebrow: 'Western New York &middot; Local stock',
-        title: 'You\u2019re in the <em>Genesee region.</em><br />American Pro porch is stocked near you.',
+        eyebrow: 'Western New York &middot; Local Dealer',
+        title: 'You\u2019re in the <em>Genesee region.</em><br />American Pro porch is available near you.',
         blurb:
           'Across Western New York and the Finger Lakes, ' +
           '<strong>Genesee Reserve Supply</strong> is our authorized ' +
-          'two-step wholesale distributor for porch flooring. They stock ' +
-          'American Pro at both Rochester and Buffalo branches and ' +
+          'two-step wholesale distributor for porch flooring. They supply ' +
+          'American Pro from both Rochester and Buffalo branches and ' +
           'route it through their independent lumberyard network ' +
           'across the region.',
         primary: { label: 'Call Genesee toll free 1-800-724-1000', href: 'tel:18007241000' },
@@ -115,19 +115,19 @@
       ],
       banner: {
         headline: 'Looking for PVC decking on Cape Cod?',
-        subtext: 'Stonewood Products stocks American Pro Legacy PVC decking in Harwich &amp; Mashpee.',
+        subtext: 'Stonewood Products sells American Pro Legacy PVC decking in Harwich &amp; Mashpee.',
         ctaLabel: 'See where to buy',
         ctaHrefRel: 'pages/decking.html#where-to-buy',
         theme: 'sea'
       },
       callout: {
         slot: '[data-geo-decking-callout]',
-        eyebrow: 'Cape Cod &amp; SE Massachusetts &middot; Local stock',
-        title: 'You\u2019re on the <em>Cape.</em><br />American Pro Legacy decking is stocked near you.',
+        eyebrow: 'Cape Cod &amp; SE Massachusetts &middot; Local Dealer',
+        title: 'You\u2019re on the <em>Cape.</em><br />American Pro Legacy decking is available near you.',
         blurb:
           'Across Cape Cod and Southeastern Massachusetts, ' +
           '<strong>Stonewood Products</strong> is our authorized dealer ' +
-          'for American Pro Legacy PVC decking. They stock decking at the ' +
+          'for American Pro Legacy PVC decking. They sell decking at the ' +
           'Harwich flagship and the Mashpee store, and ship nationally ' +
           'through their online team. Family-run, building-products people ' +
           'serving the Cape since 1997.',
@@ -284,7 +284,7 @@
       return '<li><strong>' + br.label + '</strong><a href="' + br.phoneHref + '">' + br.phoneText + '</a></li>';
     }).join('');
     return (
-      '<aside class="geo-porch-callout geo-porch-callout--' + c.theme + '" data-region="' + region.id + '" aria-label="Local stock notice">' +
+      '<aside class="geo-porch-callout geo-porch-callout--' + c.theme + '" data-region="' + region.id + '" aria-label="Local dealer notice">' +
         '<div class="container">' +
           '<div class="geo-porch-card">' +
             '<div class="geo-porch-card-body">' +
