@@ -1,6 +1,6 @@
 /* ==========================================================
    Homepage sell hero (Concept A) plus product tiles (Concept C)
-   The interactive house lives in the Explore the Home section below.
+   Follows the house hero: porch photo, proof, and product tiles.
    ========================================================== */
 
 .home-sell {
@@ -13,7 +13,7 @@
   isolation: isolate;
   overflow: hidden;
   color: #fff;
-  min-height: clamp(520px, calc(100vh - 17rem), 760px);
+  min-height: clamp(420px, 52vh, 620px);
   display: flex;
   align-items: flex-end;
 }
@@ -150,9 +150,33 @@
   color: var(--color-primary);
 }
 .home-sell-tile__media {
+  position: relative;
   aspect-ratio: 16 / 8;
   overflow: hidden;
   background: #d7d2c8;
+}
+.home-sell-tile__shown {
+  position: absolute;
+  left: 0.7rem;
+  bottom: 0.7rem;
+  z-index: 1;
+  margin: 0;
+  padding: 0.35rem 0.6rem;
+  font: 600 0.7rem/1.2 var(--font-body, inherit);
+  letter-spacing: 0.01em;
+  color: #fff;
+  background: rgba(14, 31, 58, 0.78);
+  border-radius: 4px;
+  pointer-events: none;
+  text-transform: none;
+  white-space: nowrap;
+}
+.home-sell-tile__shown-line {
+  display: none;
+  margin: 0;
+  font: 600 0.78rem/1.3 var(--font-body, inherit);
+  color: #5b6478;
+  text-transform: none;
 }
 .home-sell-tile__media img {
   width: 100%;
@@ -229,10 +253,14 @@
   .home-sell-tile__body { padding: 0.7rem 0.85rem; justify-content: center; }
   .home-sell-tile h2 { font-size: 1.2rem; }
   .home-sell-tile p { font-size: 0.84rem; }
+  .home-sell-tile__shown { display: none; }
+  .home-sell-tile__shown-line { display: block; }
 }
 
 @media (min-width: 720px) and (max-width: 880px) {
   .home-sell-tiles__grid { grid-template-columns: 1fr; }
   .home-sell-tile { flex-direction: row; }
   .home-sell-tile__media { aspect-ratio: auto; width: 10rem; flex: none; }
+  .home-sell-tile__shown { display: none; }
+  .home-sell-tile__shown-line { display: block; }
 }

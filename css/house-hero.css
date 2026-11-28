@@ -215,13 +215,46 @@
 }
 .house-card__media {
   display: block;
+  position: relative;
   width: 100%;
   height: auto;
   aspect-ratio: 16 / 10;
   object-fit: cover;
+  overflow: hidden;
+}
+div.house-card__media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.house-card__shown {
+  position: absolute;
+  left: 0.6rem;
+  bottom: 0.6rem;
+  z-index: 1;
+  margin: 0;
+  padding: 0.35rem 0.6rem;
+  font: 600 0.7rem/1.2 var(--font-body, inherit);
+  letter-spacing: 0.01em;
+  color: #fff;
+  background: rgba(14, 31, 58, 0.78);
+  border-radius: 4px;
+  pointer-events: none;
+  text-transform: none;
+  white-space: nowrap;
+}
+.house-card__shown-line {
+  display: none;
+  margin: 0.25rem 0 0;
+  font: 600 0.78rem/1.3 var(--font-body, inherit);
+  color: #5b6478;
+  text-transform: none;
 }
 .house-card__body { padding: 0 0 1.1rem; }
-.house-card__body > :not(img) { margin-left: 1.15rem; margin-right: 1.15rem; }
+.house-card__body > :not(.house-card__media) { margin-left: 1.15rem; margin-right: 1.15rem; }
 .house-card__eyebrow {
   display: block;
   margin-top: 0.95rem;
@@ -323,9 +356,9 @@
 
 /* ---------- Desktop overlay layout ---------- */
 @media (min-width: 1200px) {
-  /* The house is now a mid-page Explore the Home section. 6.5rem leaves
-     room for the sticky header so chips stay in view once scrolled here. */
-  .house-hero { height: clamp(560px, calc(100vh - 6.5rem), 840px); }
+  /* 11rem leaves room for the sticky header and the slim events banner
+     so the first viewport shows the full house, including chips. */
+  .house-hero { height: clamp(580px, calc(100vh - 11rem), 880px); }
   .house-stage { position: absolute; inset: 0; aspect-ratio: auto; height: 100%; }
   .house-stage::after {                 /* scrim behind headline; fades before the front door */
     content: "";
@@ -347,12 +380,12 @@
   }
   .house-copy__inner { padding: 0 0 0 clamp(1.5rem, 3vw, 3.25rem); max-width: none; margin: 0; }
   .house-copy__inner > * { pointer-events: auto; }
-  .house-title { max-width: 18ch; text-shadow: 0 2px 24px rgba(6, 18, 42, 0.45); }
-  .house-sub { max-width: 34ch; margin-top: 0.7rem; }
-  .house-actions { margin-top: 1.1rem; }
-  .house-chips { margin-top: 1.05rem; }
+  .house-title { max-width: 22ch; font-size: clamp(1.85rem, 1.15rem + 1.8vw, 3.05rem); text-shadow: 0 2px 24px rgba(6, 18, 42, 0.45); }
+  .house-sub { max-width: 34ch; margin-top: 0.6rem; }
+  .house-actions { margin-top: 0.95rem; }
+  .house-chips { margin-top: 0.85rem; }
   .house-copy { align-items: flex-end; }
-  .house-copy__inner { padding-bottom: 1.5rem; }
+  .house-copy__inner { padding-bottom: 1.25rem; }
   .house-hint { right: 1.5rem; bottom: 1.5rem; }
   /* Keep the Front Door label visible and to the right of the hotspot,
      out of the headline overlay, at 1280 and 1440 widths. */
@@ -395,7 +428,9 @@
   .house-card[hidden] { display: none; }
   .house-card__body { display: contents; }
   .house-card__media { grid-row: 1 / span 6; height: 100%; aspect-ratio: auto; }
-  .house-card__body > :not(img) { grid-column: 2; margin-left: 0.9rem; margin-right: 0.9rem; }
+  .house-card__body > :not(.house-card__media) { grid-column: 2; margin-left: 0.9rem; margin-right: 0.9rem; }
+  .house-card__shown { display: none; }
+  .house-card__shown-line { display: block; }
   .house-card__eyebrow { margin-top: 0.85rem; margin-right: 2.6rem !important; }
   .house-card__title { font-size: 1.15rem; margin-right: 2.4rem !important; }
   .house-card__text { font-size: 0.82rem; }
