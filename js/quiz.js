@@ -116,7 +116,7 @@
   var FILLER = [
     'Fully capped PVC, will not rot, splinter, or feed mold.',
     'Backed by a lifetime limited warranty.',
-    'Made in the USA by Patwin Plastics since 1971.'
+    'Made in America by Patwin Plastics since 1971.'
   ];
 
   // Two top color picks based on winner and Q2/Q3.
