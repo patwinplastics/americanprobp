@@ -281,24 +281,24 @@
     {
       id: 'window-door-trim',
       category: 'mouldings',
-      name: 'Window & Door Trim Kit',
+      name: 'Window & Door Mouldings Kit',
       tagline: 'Brickmould, Windsor casing, backband, historical sill, and drip cap: a full opening in one mailer.',
-      audience: 'Trimming out windows and doors',
+      audience: 'Finishing windows and doors',
       page: 'mouldings',
       colors: { mouldings: ['WM180PVC', 'WC1CTPVC', '138BBPVC', 'SILL7650PVC', 'WM197PVC'] },
       extras: [],
-      note: 'Window & Door Trim kit: WM180PVC Brickmould, WC1CTPVC Windsor Casing, 138BBPVC Backband, SILL7650PVC Historical Sill, WM197PVC Drip Cap.'
+      note: 'Window & Door Mouldings kit: WM180PVC Brickmould, WC1CTPVC Windsor Casing, 138BBPVC Backband, SILL7650PVC Historical Sill, WM197PVC Drip Cap.'
     },
     {
       id: 'exterior-trim',
       category: 'mouldings',
-      name: 'Exterior Trim Kit',
-      tagline: 'Water table, rake mould, shingle mould, and rab panel for the siding-to-trim details that take weather.',
+      name: 'Exterior Mouldings Kit',
+      tagline: 'Water table, rake mould, shingle mould, and rab panel for the details where siding meets mouldings that take weather.',
       audience: 'Siding transitions, gables, and water tables',
       page: 'mouldings',
       colors: { mouldings: ['WATERTABLEPVC', 'RAKEPVC', 'WM210PVC', 'ES11PVC'] },
       extras: [],
-      note: 'Exterior Trim kit: WATERTABLEPVC Water Table, RAKEPVC Rake Mould, WM210PVC Shingle Mould, ES11PVC Rab Panel.'
+      note: 'Exterior Mouldings kit: WATERTABLEPVC Water Table, RAKEPVC Rake Mould, WM210PVC Shingle Mould, ES11PVC Rab Panel.'
     },
     {
       id: 'porch-ceiling-finish',
