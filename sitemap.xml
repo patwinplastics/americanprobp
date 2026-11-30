@@ -4,7 +4,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://americanprobp.com/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/" />
@@ -21,7 +21,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/lookbook/</loc>
-    <lastmod>2026-07-09</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/lookbook/" />
@@ -29,7 +29,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/american-pro.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/american-pro.html" />
@@ -37,29 +37,29 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/decking.html</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/decking.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://americanprobp.com/pages/decking.html" />
     <image:image>
       <image:loc>https://americanprobp.com/images/og/og-decking.jpg</image:loc>
-      <image:title>TrueGrain Deck PVC decking boards in six wood-grain colors</image:title>
+      <image:title>TrueGrain Deck PVC decking boards in six wood grain colors</image:title>
     </image:image>
     <image:image>
       <image:loc>https://americanprobp.com/images/product_decking.webp</image:loc>
-      <image:title>Close-up of warm wood-grain PVC composite decking boards</image:title>
+      <image:title>Close up of warm wood grain PVC composite decking boards</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://americanprobp.com/pages/truegrain-laminate-data-sheet.html</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.70</priority>
   </url>
   <url>
     <loc>https://americanprobp.com/pages/truegrain-deck.html</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/truegrain-deck.html" />
@@ -70,12 +70,12 @@
     </image:image>
     <image:image>
       <image:loc>https://americanprobp.com/images/truegrain_swatches/tropical_walnut.jpg</image:loc>
-      <image:title>TrueGrain Deck wood-grain swatch, Tropical Walnut</image:title>
+      <image:title>TrueGrain Deck wood grain swatch, Tropical Walnut</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://americanprobp.com/pages/legacy-pvc-decking.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/legacy-pvc-decking.html" />
@@ -87,7 +87,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/invisiclip.html</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/invisiclip.html" />
@@ -95,7 +95,7 @@
     <image:image>
       <image:loc>https://americanprobp.com/images/invisiclip/clip_macro_hero.jpg</image:loc>
       <image:title>InvisiClip hidden fastener clip macro</image:title>
-      <image:caption>Engineered POM clip for hidden-fastener PVC decking, sits on stainless rail at 16 in. on center maximum.</image:caption>
+      <image:caption>Engineered POM clip for hidden fastener PVC decking, sits on stainless rail at 16 in. on center maximum.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://americanprobp.com/images/invisiclip/exploded_install.png</image:loc>
@@ -104,7 +104,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/porch.html</loc>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/porch.html" />
@@ -120,7 +120,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/porch-flooring-new-york.html</loc>
-    <lastmod>2026-08-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/porch-flooring-new-york.html" />
@@ -132,19 +132,19 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/porch-flooring-western-new-york.html</loc>
-    <lastmod>2026-08-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/porch-flooring-western-new-york.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://americanprobp.com/pages/porch-flooring-western-new-york.html" />
     <image:image>
       <image:loc>https://americanprobp.com/images/product_porch.webp</image:loc>
-      <image:title>PVC porch flooring stocked in Western New York and the Finger Lakes</image:title>
+      <image:title>PVC porch flooring available in Western New York and the Finger Lakes</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://americanprobp.com/pages/porch-flooring-pittsburgh.html</loc>
-    <lastmod>2026-08-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/porch-flooring-pittsburgh.html" />
@@ -156,7 +156,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/pvc-vs-wood-vs-composite-porch-flooring.html</loc>
-    <lastmod>2026-06-29</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/pvc-vs-wood-vs-composite-porch-flooring.html" />
@@ -168,26 +168,26 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/how-to-install-pvc-porch-flooring.html</loc>
-    <lastmod>2026-06-29</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/how-to-install-pvc-porch-flooring.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://americanprobp.com/pages/how-to-install-pvc-porch-flooring.html" />
     <image:image>
       <image:loc>https://americanprobp.com/images/og/og-porch.jpg</image:loc>
-      <image:title>How to install tongue-and-groove PVC porch flooring</image:title>
+      <image:title>How to install tongue and groove PVC porch flooring</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://americanprobp.com/pages/mouldings.html</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/mouldings.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://americanprobp.com/pages/mouldings.html" />
     <image:image>
       <image:loc>https://americanprobp.com/images/og/og-mouldings.jpg</image:loc>
-      <image:title>PVC architectural mouldings and trim catalog</image:title>
+      <image:title>PVC architectural mouldings catalog</image:title>
     </image:image>
     <image:image>
       <image:loc>https://americanprobp.com/images/product_moulding.webp</image:loc>
@@ -196,7 +196,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/inspiration.html</loc>
-    <lastmod>2026-05-04</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/inspiration.html" />
@@ -207,12 +207,12 @@
     </image:image>
     <image:image>
       <image:loc>https://americanprobp.com/images/gallery_pool.webp</image:loc>
-      <image:title>Pool deck with grey wood-grain PVC composite decking</image:title>
+      <image:title>Pool deck with grey wood grain PVC composite decking</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://americanprobp.com/pages/calculator.html</loc>
-    <lastmod>2026-05-04</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/calculator.html" />
@@ -220,19 +220,19 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/about.html</loc>
-    <lastmod>2026-05-04</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/about.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://americanprobp.com/pages/about.html" />
     <image:image>
       <image:loc>https://americanprobp.com/images/house_hero/house-1672.jpg</image:loc>
-      <image:title>Patwin Plastics PVC extrusion facility, Linden NJ</image:title>
+      <image:title>Patwin Plastics PVC extrusion facility</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://americanprobp.com/pages/events.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/events.html" />
@@ -240,7 +240,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/dealers.html</loc>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/dealers.html" />
@@ -248,7 +248,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/pvc-decking-cape-cod.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/pvc-decking-cape-cod.html" />
@@ -281,7 +281,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/pvc-decking-marthas-vineyard.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/pvc-decking-marthas-vineyard.html" />
@@ -289,7 +289,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/pvc-decking-nantucket.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/pvc-decking-nantucket.html" />
@@ -297,7 +297,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/pvc-decking-southeastern-massachusetts.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/pvc-decking-southeastern-massachusetts.html" />
@@ -305,7 +305,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/dealers/stonewood-products.html</loc>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/dealers/stonewood-products.html" />
@@ -313,7 +313,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/contact.html</loc>
-    <lastmod>2026-05-04</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/contact.html" />
@@ -321,7 +321,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/blog/index.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/blog/index.html" />
@@ -329,7 +329,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/blog/posts/pvc-window-door-mouldings.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/blog/posts/pvc-window-door-mouldings.html" />
@@ -341,7 +341,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/blog/posts/look-up-porch-ceiling.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/blog/posts/look-up-porch-ceiling.html" />
@@ -353,7 +353,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/blog/posts/choosing-a-truegrain-deck-color.html</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/blog/posts/choosing-a-truegrain-deck-color.html" />
@@ -365,7 +365,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/blog/posts/why-made-in-america-is-worth-it.html</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/blog/posts/why-made-in-america-is-worth-it.html" />
@@ -377,31 +377,31 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/blog/posts/pvc-deck-winter-prep-holiday-hosting.html</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/blog/posts/pvc-deck-winter-prep-holiday-hosting.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://americanprobp.com/pages/blog/posts/pvc-deck-winter-prep-holiday-hosting.html" />
     <image:image>
       <image:loc>https://americanprobp.com/images/blog_winter_prep_hero_tropical_walnut.jpg</image:loc>
-      <image:title>Snow-dusted deck with TrueGrain Tropical Walnut PVC decking, string lights, a wreath on the door, and a plastic shovel and broom ready for winter</image:title>
+      <image:title>Snow dusted deck with TrueGrain Tropical Walnut PVC decking, string lights, a wreath on the door, and a plastic shovel and broom ready for winter</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://americanprobp.com/pages/blog/posts/picture-frame-borders-and-stairs-pvc-deck.html</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/blog/posts/picture-frame-borders-and-stairs-pvc-deck.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://americanprobp.com/pages/blog/posts/picture-frame-borders-and-stairs-pvc-deck.html" />
     <image:image>
       <image:loc>https://americanprobp.com/images/blog_picture_frame_stairs_hero.webp</image:loc>
-      <image:title>PVC deck with a Chestnut picture-frame border, breaker board, and two-board stair treads</image:title>
+      <image:title>PVC deck with a Chestnut picture frame border, breaker board, and two board stair treads</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://americanprobp.com/pages/blog/posts/truegrain-vs-legacy-pvc-decking.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/blog/posts/truegrain-vs-legacy-pvc-decking.html" />
@@ -413,31 +413,31 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/blog/posts/why-porch-flooring-must-be-waterproof.html</loc>
-    <lastmod>2026-09-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/blog/posts/why-porch-flooring-must-be-waterproof.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://americanprobp.com/pages/blog/posts/why-porch-flooring-must-be-waterproof.html" />
     <image:image>
       <image:loc>https://americanprobp.com/images/og/og-blog-porch-driftwood.jpg</image:loc>
-      <image:title>Illustration of Driftwood gray tongue-and-groove porch flooring running perpendicular to the house</image:title>
+      <image:title>Illustration of Driftwood gray tongue and groove porch flooring running perpendicular to the house</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://americanprobp.com/pages/blog/posts/stonewood-fall-deck-order-window.html</loc>
-    <lastmod>2026-09-09</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/blog/posts/stonewood-fall-deck-order-window.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://americanprobp.com/pages/blog/posts/stonewood-fall-deck-order-window.html" />
     <image:image>
       <image:loc>https://americanprobp.com/images/og/og-stonewood-cape-cod.jpg</image:loc>
-      <image:title>American Pro Legacy PVC decking in Driftwood and Khaki on a Cape Cod home, stocked by Stonewood Products</image:title>
+      <image:title>American Pro Legacy PVC decking in Driftwood and Khaki on a Cape Cod home, available from Stonewood Products</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://americanprobp.com/pages/blog/posts/choosing-crown-moulding-size-profile.html</loc>
-    <lastmod>2026-08-18</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/blog/posts/choosing-crown-moulding-size-profile.html" />
@@ -449,55 +449,55 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/blog/posts/hidden-fasteners-vs-face-screwing.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/blog/posts/hidden-fasteners-vs-face-screwing.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://americanprobp.com/pages/blog/posts/hidden-fasteners-vs-face-screwing.html" />
     <image:image>
       <image:loc>https://americanprobp.com/images/blog_hidden_vs_screwed_hero.jpg</image:loc>
-      <image:title>Contractor installing American Pro wood-grain PVC deck boards, comparing face screwing with hidden fastener clip systems</image:title>
+      <image:title>Contractor installing American Pro wood grain PVC deck boards, comparing face screwing with hidden fastener clip systems</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://americanprobp.com/pages/blog/posts/welcome-stonewood-cape-cod-dealer.html</loc>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/blog/posts/welcome-stonewood-cape-cod-dealer.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://americanprobp.com/pages/blog/posts/welcome-stonewood-cape-cod-dealer.html" />
     <image:image>
       <image:loc>https://americanprobp.com/images/og/og-stonewood-cape-cod.jpg</image:loc>
-      <image:title>American Pro Legacy PVC decking in Driftwood and Khaki on a Cape Cod home, stocked by Stonewood Products</image:title>
+      <image:title>American Pro Legacy PVC decking in Driftwood and Khaki on a Cape Cod home, available from Stonewood Products</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://americanprobp.com/pages/blog/posts/legacy-pvc-six-colors.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/blog/posts/legacy-pvc-six-colors.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://americanprobp.com/pages/blog/posts/legacy-pvc-six-colors.html" />
     <image:image>
       <image:loc>https://americanprobp.com/images/truegrain_hero/khaki-1600.webp</image:loc>
-      <image:title>American Pro Legacy PVC Decking in Khaki, one of six solid through-the-board colors</image:title>
+      <image:title>American Pro Legacy PVC Decking in Khaki, one of six solid through the board colors</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://americanprobp.com/pages/blog/posts/invisiclip-wind-uplift-tested.html</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/blog/posts/invisiclip-wind-uplift-tested.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://americanprobp.com/pages/blog/posts/invisiclip-wind-uplift-tested.html" />
     <image:image>
       <image:loc>https://americanprobp.com/images/invisiclip/hero_lifestyle_aged_oak.webp</image:loc>
-      <image:title>American Pro TrueGrain decking in Aged Oak on InvisiClip hidden fasteners, fastener-free deck surface</image:title>
+      <image:title>American Pro TrueGrain decking in Aged Oak on InvisiClip hidden fasteners, fastener free deck surface</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://americanprobp.com/pages/blog/posts/lakeside-deck-aged-oak-invisiclip.html</loc>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/blog/posts/lakeside-deck-aged-oak-invisiclip.html" />
@@ -509,19 +509,19 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/blog/posts/pvc-mouldings-dont-rot.html</loc>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/blog/posts/pvc-mouldings-dont-rot.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://americanprobp.com/pages/blog/posts/pvc-mouldings-dont-rot.html" />
     <image:image>
       <image:loc>https://americanprobp.com/images/product_moulding.webp</image:loc>
-      <image:title>American Pro PVC architectural mouldings extruded in Linden, NJ</image:title>
+      <image:title>American Pro PVC architectural mouldings</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://americanprobp.com/pages/blog/posts/porch-reborn-1908-victorian-tuscany.html</loc>
-    <lastmod>2026-06-08</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/blog/posts/porch-reborn-1908-victorian-tuscany.html" />
@@ -529,7 +529,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/blog/posts/why-pvc-decks-stay-cooler.html</loc>
-    <lastmod>2026-06-22</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/blog/posts/why-pvc-decks-stay-cooler.html" />
@@ -541,7 +541,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/blog/posts/truegrain-deck-construction.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/blog/posts/truegrain-deck-construction.html" />
@@ -553,7 +553,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/blog/posts/invisiclip-launch.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/blog/posts/invisiclip-launch.html" />
@@ -561,7 +561,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/blog/posts/made-in-linden-nj.html</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/blog/posts/made-in-linden-nj.html" />
@@ -569,7 +569,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/blog/posts/spring-deck-planning-checklist.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/blog/posts/spring-deck-planning-checklist.html" />
@@ -577,7 +577,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/blog/posts/where-to-buy-east-coast.html</loc>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/blog/posts/where-to-buy-east-coast.html" />
@@ -596,7 +596,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/royal-ipe-pvc-decking.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/royal-ipe-pvc-decking.html" />
@@ -604,25 +604,25 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/privacy-policy.html</loc>
-    <lastmod>2026-06-11</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://americanprobp.com/pages/warranty.html</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://americanprobp.com/pages/terms-and-conditions.html</loc>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://americanprobp.com/pages/pvc-vs-composite-decking.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/pvc-vs-composite-decking.html" />
@@ -634,7 +634,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/truegrain-vs-capped-composite-decking.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/truegrain-vs-capped-composite-decking.html" />
@@ -646,7 +646,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/decking-profiles.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/decking-profiles.html" />
@@ -658,7 +658,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/premium-pvc-decking-comparison.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/premium-pvc-decking-comparison.html" />
@@ -670,7 +670,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/realistic-woodgrain-pvc-decking.html</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/realistic-woodgrain-pvc-decking.html" />
@@ -682,7 +682,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/cellular-pvc-decking-guide.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/cellular-pvc-decking-guide.html" />
@@ -694,7 +694,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/ipe-wood-alternative-decking.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/ipe-wood-alternative-decking.html" />
@@ -706,7 +706,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/pvc-decking-coastal-homes.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/pvc-decking-coastal-homes.html" />
@@ -716,11 +716,11 @@
       <image:title>PVC decking for coastal homes</image:title>
     </image:image>
   </url>
-  <url><loc>https://americanprobp.com/pages/resources.html</loc><lastmod>2026-10-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://americanprobp.com/pages/for-the-pros.html</loc><lastmod>2026-09-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://americanprobp.com/pages/resources.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://americanprobp.com/pages/for-the-pros.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://americanprobp.com/pages/custom-historic-profiles.html</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/custom-historic-profiles.html" />
@@ -731,7 +731,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/profile-designer.html</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/profile-designer.html" />
@@ -739,7 +739,7 @@
   </url>
   <url>
     <loc>https://americanprobp.com/pages/porch-ceiling.html</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/porch-ceiling.html" />

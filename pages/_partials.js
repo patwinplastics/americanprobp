@@ -175,7 +175,7 @@
           <a href="${B}index.html" class="logo">
             <img src="${B}images/logo/americanpro-header-white.png?v=2" alt="American Pro Building Products" class="logo-img logo-img--footer" width="2000" height="765"/>
           </a>
-          <p>American-made PVC building products. A division of Patwin Plastics, manufacturing precision profiles in the USA since 1971.</p>
+          <p>PVC building products made in America. A division of Patwin Plastics, manufacturing precision profiles since 1971.</p>
           <div class="footer-contact"><a href="tel:18774426776">1-877-442-6776</a><a href="mailto:sales@americanprobp.com">sales@americanprobp.com</a><span>Mon to Fri, 8am to 4pm ET</span></div>
           <div class="footer-badges">
           <a class="nadra-badge nadra-badge--footer" href="https://nadra.org/" target="_blank" rel="noopener">

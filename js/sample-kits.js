@@ -27,21 +27,21 @@
 
   var SWATCH = {
     truegrain: {
-      'New England Birch': 'images/truegrain_swatches/new_england_birch.jpg',
-      'Coastal Driftwood': 'images/truegrain_swatches/coastal_driftwood.jpg',
-      'Aged Oak': 'images/truegrain_swatches/aged_oak.jpg',
-      'Embered Taupe': 'images/truegrain_swatches/embered_taupe.jpg',
-      'Royal IPE': 'images/truegrain_swatches/royal_ipe.jpg',
-      'Tropical Walnut': 'images/truegrain_swatches/tropical_walnut.jpg'
+      'New England Birch': 'images/truegrain_swatches/new_england_birch.webp',
+      'Coastal Driftwood': 'images/truegrain_swatches/coastal_driftwood.webp',
+      'Aged Oak': 'images/truegrain_swatches/aged_oak.webp',
+      'Embered Taupe': 'images/truegrain_swatches/embered_taupe.webp',
+      'Royal IPE': 'images/truegrain_swatches/royal_ipe.webp',
+      'Tropical Walnut': 'images/truegrain_swatches/tropical_walnut.webp'
     },
     legacy: {
-      'Driftwood': 'images/deck_swatches/driftwood.jpg',
-      'Khaki': 'images/deck_swatches/khaki.jpg',
-      'Hazelnut': 'images/deck_swatches/hazelnut.jpg',
-      'Beachwood': 'images/deck_swatches/beachwood.jpg',
-      'Chestnut': 'images/deck_swatches/chestnut.jpg',
-      'Redwood': 'images/deck_swatches/redwood.jpg',
-      'Slate': 'images/deck_swatches/slate.jpg'
+      'Driftwood': 'images/deck_swatches/driftwood.webp',
+      'Khaki': 'images/deck_swatches/khaki.webp',
+      'Hazelnut': 'images/deck_swatches/hazelnut.webp',
+      'Beachwood': 'images/deck_swatches/beachwood.webp',
+      'Chestnut': 'images/deck_swatches/chestnut.webp',
+      'Redwood': 'images/deck_swatches/redwood.webp',
+      'Slate': 'images/deck_swatches/slate.webp'
     },
     porch: {
       'Driftwood': 'images/porch_swatches/driftwood.jpg',
@@ -144,7 +144,7 @@
       id: 'modern-neutrals',
       category: 'decking',
       name: 'Modern Neutrals',
-      tagline: 'Taupe, tan, and sand tones for transitional homes and earth-tone siding.',
+      tagline: 'Taupe, tan, and sand tones for transitional homes and earth tone siding.',
       audience: 'Tan and taupe exteriors',
       page: 'legacy-pvc-decking',
       lines: ['legacy', 'truegrain'],
@@ -204,7 +204,7 @@
       category: 'decking',
       name: 'Full Legacy Palette',
       tagline: 'All seven Legacy PVC solid colors side by side, from Driftwood to Slate.',
-      audience: 'Comparing the full solid-color range',
+      audience: 'Comparing the full solid color range',
       page: 'legacy-pvc-decking',
       lines: ['legacy'],
       colors: {
@@ -221,7 +221,7 @@
       id: 'porch-coastal-greys',
       category: 'porch',
       name: 'Porch Coastal Greys',
-      tagline: 'Driftwood, Slate, and Beachwood tongue-and-groove boards in both thicknesses.',
+      tagline: 'Driftwood, Slate, and Beachwood tongue and groove boards in both thicknesses.',
       audience: 'White, grey, and blue exteriors',
       page: 'porch',
       colors: { porch: ['Driftwood', 'Slate', 'Beachwood'] },
@@ -233,8 +233,8 @@
       id: 'porch-warm-woods',
       category: 'porch',
       name: 'Porch Warm Woods',
-      tagline: 'Tuscany, Chestnut, and Redwood tongue-and-groove boards in both thicknesses.',
-      audience: 'Painted-wood porches going maintenance-free',
+      tagline: 'Tuscany, Chestnut, and Redwood tongue and groove boards in both thicknesses.',
+      audience: 'Painted wood porches going maintenance free',
       page: 'porch',
       colors: { porch: ['Tuscany', 'Chestnut', 'Redwood'] },
       thickness: ['3/4', '1'],
@@ -281,24 +281,24 @@
     {
       id: 'window-door-trim',
       category: 'mouldings',
-      name: 'Window & Door Trim Kit',
+      name: 'Window & Door Mouldings Kit',
       tagline: 'Brickmould, Windsor casing, backband, historical sill, and drip cap: a full opening in one mailer.',
-      audience: 'Trimming out windows and doors',
+      audience: 'Finishing windows and doors',
       page: 'mouldings',
       colors: { mouldings: ['WM180PVC', 'WC1CTPVC', '138BBPVC', 'SILL7650PVC', 'WM197PVC'] },
       extras: [],
-      note: 'Window & Door Trim kit: WM180PVC Brickmould, WC1CTPVC Windsor Casing, 138BBPVC Backband, SILL7650PVC Historical Sill, WM197PVC Drip Cap.'
+      note: 'Window & Door Mouldings kit: WM180PVC Brickmould, WC1CTPVC Windsor Casing, 138BBPVC Backband, SILL7650PVC Historical Sill, WM197PVC Drip Cap.'
     },
     {
       id: 'exterior-trim',
       category: 'mouldings',
-      name: 'Exterior Trim Kit',
-      tagline: 'Water table, rake mould, shingle mould, and rab panel for the siding-to-trim details that take weather.',
+      name: 'Exterior Mouldings Kit',
+      tagline: 'Water table, rake mould, shingle mould, and rab panel for the details where siding meets mouldings that take weather.',
       audience: 'Siding transitions, gables, and water tables',
       page: 'mouldings',
       colors: { mouldings: ['WATERTABLEPVC', 'RAKEPVC', 'WM210PVC', 'ES11PVC'] },
       extras: [],
-      note: 'Exterior Trim kit: WATERTABLEPVC Water Table, RAKEPVC Rake Mould, WM210PVC Shingle Mould, ES11PVC Rab Panel.'
+      note: 'Exterior Mouldings kit: WATERTABLEPVC Water Table, RAKEPVC Rake Mould, WM210PVC Shingle Mould, ES11PVC Rab Panel.'
     },
     {
       id: 'porch-ceiling-finish',
@@ -528,7 +528,7 @@
     notice.setAttribute('role', 'status');
     notice.innerHTML =
       '<span class="kit-notice__badge">Kit loaded</span>' +
-      '<p><b>' + esc(kit.name) + '</b> (' + pieceCount(kit) + ' pieces) is pre-selected below. ' +
+      '<p><b>' + esc(kit.name) + '</b> (' + pieceCount(kit) + ' pieces) is pre selected below. ' +
       'Add or remove anything you like, then fill in your shipping details.' +
       (thick ? ' One piece per color in each thickness: ' + esc(thick) + '.' : '') +
       (kit.extras && kit.extras.length ? ' Both boards ship in the Grooved for InvisiClip profile with a clip and rail section.' : '') +

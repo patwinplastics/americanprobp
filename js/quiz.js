@@ -21,21 +21,21 @@
   // Image and cross-page paths are written relative to a product page (../).
   var SWATCH = {
     truegrain: {
-      'New England Birch': '../images/truegrain_swatches/new_england_birch.jpg',
-      'Aged Oak': '../images/truegrain_swatches/aged_oak.jpg',
-      'Coastal Driftwood': '../images/truegrain_swatches/coastal_driftwood.jpg',
-      'Embered Taupe': '../images/truegrain_swatches/embered_taupe.jpg',
-      'Royal IPE': '../images/truegrain_swatches/royal_ipe.jpg',
-      'Tropical Walnut': '../images/truegrain_swatches/tropical_walnut.jpg'
+      'New England Birch': '../images/truegrain_swatches/new_england_birch.webp',
+      'Aged Oak': '../images/truegrain_swatches/aged_oak.webp',
+      'Coastal Driftwood': '../images/truegrain_swatches/coastal_driftwood.webp',
+      'Embered Taupe': '../images/truegrain_swatches/embered_taupe.webp',
+      'Royal IPE': '../images/truegrain_swatches/royal_ipe.webp',
+      'Tropical Walnut': '../images/truegrain_swatches/tropical_walnut.webp'
     },
     legacy: {
-      'Driftwood': '../images/deck_swatches/driftwood.jpg',
-      'Khaki': '../images/deck_swatches/khaki.jpg',
-      'Beachwood': '../images/deck_swatches/beachwood.jpg',
-      'Hazelnut': '../images/deck_swatches/hazelnut.jpg',
-      'Chestnut': '../images/deck_swatches/chestnut.jpg',
-      'Redwood': '../images/deck_swatches/redwood.jpg',
-      'Slate': '../images/deck_swatches/slate.jpg'
+      'Driftwood': '../images/deck_swatches/driftwood.webp',
+      'Khaki': '../images/deck_swatches/khaki.webp',
+      'Beachwood': '../images/deck_swatches/beachwood.webp',
+      'Hazelnut': '../images/deck_swatches/hazelnut.webp',
+      'Chestnut': '../images/deck_swatches/chestnut.webp',
+      'Redwood': '../images/deck_swatches/redwood.webp',
+      'Slate': '../images/deck_swatches/slate.webp'
     }
   };
 
@@ -44,7 +44,7 @@
       key: 'truegrain',
       name: 'TrueGrain Deck™',
       eyebrow: 'Your match',
-      hero: '../images/truegrain_swatches/tropical_walnut.jpg',
+      hero: '../images/truegrain_swatches/tropical_walnut.webp',
       heroAlt: 'TrueGrain Deck PVC decking color swatch',
       page: '../pages/truegrain-deck.html',
       samplesCross: '../pages/truegrain-deck.html#samples'
@@ -53,7 +53,7 @@
       key: 'legacy',
       name: 'Legacy PVC Decking',
       eyebrow: 'Your match',
-      hero: '../images/deck_swatches/driftwood.jpg',
+      hero: '../images/deck_swatches/driftwood.webp',
       heroAlt: 'Legacy PVC Decking color swatch',
       page: '../pages/legacy-pvc-decking.html',
       samplesCross: '../pages/legacy-pvc-decking.html#samples'
@@ -88,7 +88,7 @@
     heat_tg: 'Cool underfoot and capped on four sides to shrug off heat, fade, and weather.',
     heat_lg: 'Solid, capped PVC that runs cool and resists heat cycling year after year.',
     price: 'The value workhorse: same PVC chemistry in classic solid colors at a friendlier price.',
-    ease: 'Installer friendly: top-fasten or hidden-clip ready and Pro Plug compatible.'
+    ease: 'Installer friendly: top fasten or hidden clip ready and Pro Plug compatible.'
   };
 
   // Bullet pools keyed by question then answer, gated by which line won.
@@ -101,12 +101,12 @@
     },
     2: {
       look:  { win: 'truegrain', text: 'Six hardwood tones from birch to ipe, laminated for depth.' },
-      heat:  { win: 'either',    tg: 'Capped cellular PVC runs cooler than composite in summer sun.', lg: 'Solid PVC extrusion with a cool-touch surface in real heat.' },
+      heat:  { win: 'either',    tg: 'Capped cellular PVC runs cooler than composite in summer sun.', lg: 'Solid PVC extrusion with a cool touch surface in real heat.' },
       price: { win: 'legacy',    text: 'Cellular PVC value without cutting corners on chemistry.' },
       ease:  { win: 'legacy',    text: 'Solid Edge, Grooved Edge, or InvisiClip profile: face screws, side clips, or rails.' }
     },
     1: {
-      wood:      { win: 'either', text: 'A no-splinter, no-sealing upgrade over the wood you’re removing.' },
+      wood:      { win: 'either', text: 'A no splinter, no sealing upgrade over the wood you’re removing.' },
       composite: { win: 'either', text: 'No organic fill to stain, mold, or fade like composite.' },
       pvc:       { win: 'either', text: 'A clean color and realism step up from older PVC boards.' },
       newbuild:  { win: 'either', text: 'Preview it on your plans in the 3D Deck Builder before you order.' }
@@ -116,7 +116,7 @@
   var FILLER = [
     'Fully capped PVC, will not rot, splinter, or feed mold.',
     'Backed by a lifetime limited warranty.',
-    'Made in the USA by Patwin Plastics since 1971.'
+    'Made in America by Patwin Plastics since 1971.'
   ];
 
   // Two top color picks based on winner and Q2/Q3.
