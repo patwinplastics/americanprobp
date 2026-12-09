@@ -84,9 +84,9 @@
 
   // One-line reason, keyed by Q2 (and by winner for the two heat variants).
   var REASONS = {
-    look: 'The most realistic hardwood look in capped PVC that never fades, rots, or splinters.',
-    heat_tg: 'Cool underfoot and capped on four sides to shrug off heat, fade, and weather.',
-    heat_lg: 'Solid, capped PVC that runs cool and resists heat cycling year after year.',
+    look: 'The most realistic hardwood look in ASA sealed PVC that never fades, rots, or splinters.',
+    heat_tg: 'Cool underfoot and sealed on four sides to shrug off heat, fade, and weather.',
+    heat_lg: 'Solid, ASA sealed PVC that runs cool and resists heat cycling year after year.',
     price: 'The value workhorse: same PVC chemistry in classic solid colors at a friendlier price.',
     ease: 'Installer friendly: top fasten or hidden clip ready and Pro Plug compatible.'
   };
@@ -101,7 +101,7 @@
     },
     2: {
       look:  { win: 'truegrain', text: 'Six hardwood tones from birch to ipe, laminated for depth.' },
-      heat:  { win: 'either',    tg: 'Capped cellular PVC runs cooler than composite in summer sun.', lg: 'Solid PVC extrusion with a cool touch surface in real heat.' },
+      heat:  { win: 'either',    tg: 'ASA sealed cellular PVC runs cooler than composite in summer sun.', lg: 'Solid PVC extrusion with a cool touch surface in real heat.' },
       price: { win: 'legacy',    text: 'Cellular PVC value without cutting corners on chemistry.' },
       ease:  { win: 'legacy',    text: 'Solid Edge, Grooved Edge, or InvisiClip profile: face screws, side clips, or rails.' }
     },
@@ -114,9 +114,9 @@
   };
 
   var FILLER = [
-    'Fully capped PVC, will not rot, splinter, or feed mold.',
+    'Fully ASA sealed PVC, will not rot, splinter, or feed mold.',
     'Backed by a lifetime limited warranty.',
-    'Made in America by Patwin Plastics since 1971.'
+    'Made in America Since 1971.'
   ];
 
   // Two top color picks based on winner and Q2/Q3.

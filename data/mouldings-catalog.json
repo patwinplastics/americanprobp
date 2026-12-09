@@ -146,35 +146,35 @@
       "sku": "ES11PVC",
       "name": "Rab Panel",
       "dimensions": "5/8\" x 1-3/4\"",
-      "category": "Exterior Trim",
+      "category": "Exterior Mouldings",
       "image": "images/mouldings_profiles/es11pvc.webp"
     },
     {
       "sku": "RAKEPVC",
       "name": "Rake Mould",
       "dimensions": "1\" x 2\"",
-      "category": "Exterior Trim",
+      "category": "Exterior Mouldings",
       "image": "images/mouldings_profiles/rake_mold.jpg"
     },
     {
       "sku": "WM197PVC",
       "name": "Drip Cap",
       "dimensions": "11/16\" x 1-5/8\"",
-      "category": "Exterior Trim",
+      "category": "Exterior Mouldings",
       "image": "images/mouldings_profiles/drip_cap.jpg"
     },
     {
       "sku": "WM210PVC",
       "name": "Shingle Mould",
       "dimensions": "11/16\" x 1-5/8\"",
-      "category": "Exterior Trim",
+      "category": "Exterior Mouldings",
       "image": "images/mouldings_profiles/shingle.jpg"
     },
     {
       "sku": "WATERTABLEPVC",
       "name": "Water Table",
       "dimensions": null,
-      "category": "Exterior Trim",
+      "category": "Exterior Mouldings",
       "image": "images/mouldings_profiles/watertablepvc.webp"
     },
     {
