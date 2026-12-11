@@ -247,6 +247,8 @@
     }
     if (!past) {
       html += '<button type="button" class="btn btn--ghost" data-add-to-calendar="' + esc(ev.id) + '">Add to Calendar</button>';
+    } else if (ev.recapUrl) {
+      html += '<a class="btn btn--ghost" href="' + esc(B + ev.recapUrl) + '">' + esc(ev.recapLabel || 'Read the Expo Recap') + '</a>';
     }
     html += '</div></div></article>';
     return html;
