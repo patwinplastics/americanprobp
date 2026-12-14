@@ -22,6 +22,7 @@
     next.setAttribute('aria-label', 'Next'); next.innerHTML = ARROW_R;
     var dots = document.createElement('div');
     dots.className = 'm-dots';
+    dots.setAttribute('role', 'group');
     items.forEach(function () { dots.appendChild(document.createElement('span')); });
     pager.appendChild(prev); pager.appendChild(dots); pager.appendChild(next);
     track.insertAdjacentElement('afterend', pager);
@@ -129,18 +130,18 @@
     if (!footer) return;
     function apply() { footer.classList.toggle('footer-acc', mq.matches); }
     footer.querySelectorAll('.footer-col h4').forEach(function (h) {
-      h.setAttribute('role', 'button');
-      h.setAttribute('tabindex', '0');
-      h.setAttribute('aria-expanded', 'false');
-      function toggle() {
+      if (h.querySelector('button')) return;
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'footer-acc-btn';
+      btn.setAttribute('aria-expanded', 'false');
+      while (h.firstChild) btn.appendChild(h.firstChild);
+      h.appendChild(btn);
+      btn.addEventListener('click', function () {
         if (!footer.classList.contains('footer-acc')) return;
         var col = h.parentElement, open = !col.classList.contains('is-open');
         col.classList.toggle('is-open', open);
-        h.setAttribute('aria-expanded', String(open));
-      }
-      h.addEventListener('click', toggle);
-      h.addEventListener('keydown', function (e) {
-        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
+        btn.setAttribute('aria-expanded', String(open));
       });
     });
     apply();
