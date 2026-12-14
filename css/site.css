@@ -99,6 +99,12 @@
 }
 
 /* ─── Header ─────────────────────────────────────────────────────────────── */
+/* Hold the header's height before pages/_partials.js swaps in the real header. */
+[data-include="header"] {
+  display: block;
+  min-height: var(--header-h, 6.5rem);
+}
+
 .site-header {
   position: sticky;
   top: 0;
