@@ -328,6 +328,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://americanprobp.com/pages/blog/index.html" />
   </url>
   <url>
+    <loc>https://americanprobp.com/pages/blog/posts/custom-historic-moulding-profiles.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/blog/posts/custom-historic-moulding-profiles.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://americanprobp.com/pages/blog/posts/custom-historic-moulding-profiles.html" />
+    <image:image>
+      <image:loc>https://americanprobp.com/images/blog_custom_mouldings_hero.jpg</image:loc>
+      <image:title>Custom PVC mouldings on a historic home, shown in White</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://americanprobp.com/pages/blog/posts/nrla-lbm-expo-2026-thank-you.html</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
