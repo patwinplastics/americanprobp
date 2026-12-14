@@ -1438,7 +1438,7 @@
 }
 .form-submit small {
   font-size: var(--text-xs);
-  color: var(--color-text-faint);
+  color: var(--color-text-muted);
 }
 
 /* ─── Footer ─────────────────────────────────────────────────────────────── */
@@ -2763,7 +2763,7 @@ html.reveal-ready [data-reveal].is-visible {
   gap: var(--space-3);
   font-size: var(--text-xs);
   letter-spacing: 0.04em;
-  color: var(--color-text-faint);
+  color: var(--color-text-muted);
   margin-top: var(--space-2);
 }
 .home-blog-hero-meta .home-blog-cta {
@@ -3989,7 +3989,7 @@ section[id] {
   padding: 0.2rem 0.55rem;
   border-radius: var(--radius-full);
 }
-.kit-card__lines { color: var(--color-text-faint); text-align: right; }
+.kit-card__lines { color: var(--color-text-muted); text-align: right; }
 .kit-card__name {
   font-family: var(--font-display);
   font-size: 1.45rem;
