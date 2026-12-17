@@ -276,6 +276,24 @@
 .tco-formula p { margin-top: 0.35rem; font-size: 0.78rem; line-height: 1.45; color: var(--color-text-muted); text-align: left; font-weight: 400; overflow-wrap: anywhere; }
 .tco-total .tco-formula summary, .tco-total .tco-formula p { color: #fff; }
 .tco-error { color: var(--color-accent); font-weight: 600; }
+.tco-empty {
+  background: var(--color-surface-2);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+  margin-top: var(--space-4);
+}
+.tco-empty h3 { font-size: var(--text-lg); margin-bottom: var(--space-2); }
+.tco-empty p { margin: 0; color: var(--color-text); }
+.tco-tariff-preview {
+  background: var(--color-surface-2);
+  border-radius: var(--radius-md);
+  padding: var(--space-4) var(--space-5);
+}
+.tco-tariff-preview p { margin-top: var(--space-2); }
+.tco-quote-link { color: var(--color-accent); font-weight: 700; border-bottom: 1px solid currentColor; }
+.tco-export .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+#tco-attach-label.is-disabled { opacity: 0.45; cursor: not-allowed; }
 
 .tco-guide { display: grid; gap: var(--space-4); }
 .tco-guide h2, .tco-faq h2 { margin-bottom: var(--space-3); }

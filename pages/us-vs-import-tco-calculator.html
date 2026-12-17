@@ -38,12 +38,12 @@
 
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://americanprobp.com/"},{"@type":"ListItem","position":2,"name":"Resource Center","item":"https://americanprobp.com/pages/resources.html"},{"@type":"ListItem","position":3,"name":"US vs. Import TCO Calculator","item":"https://americanprobp.com/pages/us-vs-import-tco-calculator.html"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"US vs. Import Total Cost of Ownership Calculator","url":"https://americanprobp.com/pages/us-vs-import-tco-calculator.html","applicationCategory":"BusinessApplication","operatingSystem":"Web","browserRequirements":"Requires JavaScript. Prices stay in the browser.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"provider":{"@type":"Organization","name":"American Pro Building Products","url":"https://americanprobp.com/"},"description":"A planning sheet for distributors and dealers comparing the total cost of cellular PVC mouldings, decking, and porch flooring from Linden, NJ with an import quote."}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Who is this calculator for?","acceptedAnswer":{"@type":"Answer","text":"Distributors come first, then dealers. Use it when you buy cellular PVC mouldings, decking, or porch flooring and you want a full year comparison against an import quote. American Pro Building Products, a Brand of Patwin Plastics, manufactures in Linden, NJ."}},{"@type":"Question","name":"Do my prices leave this browser?","acceptedAnswer":{"@type":"Answer","text":"No. The sheet calculates on this device. Nothing is uploaded. A shared link cannot carry your numbers, because this page ignores prices in the web address."}},{"@type":"Question","name":"Which HTS code is the default?","acceptedAnswer":{"@type":"Answer","text":"The default is 3916.20.00.20, rigid and cellular PVC window, door, decking, porch, and railing mouldings and profiles. The base rate in USITC HTS 2026 Revision 24 is 5.8%."}},{"@type":"Question","name":"Why does Mexico show two duty rates?","acceptedAnswer":{"@type":"Answer","text":"USMCA qualifying entries can be 0%. Entries that do not qualify pay the base rate plus 10%. If you choose Mexico (Not Sure), the sheet uses the higher non-USMCA rate. The importer of record has to claim USMCA. The sheet does not assume that claim."}},{"@type":"Question","name":"Are the freight numbers a carrier quote?","acceptedAnswer":{"@type":"Answer","text":"No. Ocean freight, port fees, and inland freight are editable planning estimates. The import side starts from a gateway port. The American Pro side starts from Linden, NJ. Replace any figure with your own quote."}},{"@type":"Question","name":"Why are risk ratings left out of the dollar total?","acceptedAnswer":{"@type":"Answer","text":"Risk is shown as Low, Medium, or High so a judgment call stays visible without being treated as a precise cost. The dollar total includes landed cost, cash and inventory, one time costs, and the small factors bundle."}},{"@type":"Question","name":"How do I send this with a quote request?","acceptedAnswer":{"@type":"Answer","text":"Use Request a Quote or Samples for an empty message. That link does not attach prices. If you check Attach My Comparison Summary and continue, a plain text summary is stored in this browser tab under sessionStorage and pasted into the contact form. It is not placed in the web address. Remove Summary on the contact form clears it."}},{"@type":"Question","name":"What does the sample price mean?","acceptedAnswer":{"@type":"Answer","text":"The prices, weight, and volume that appear when you open the page are sample planning numbers for a product line. They are not an American Pro quote. Replace them with the quote in front of you."}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Who is this calculator for?","acceptedAnswer":{"@type":"Answer","text":"Distributors come first, then dealers. Use it when you buy cellular PVC mouldings, decking, or porch flooring and you want a full year comparison against an import quote. American Pro Building Products, a Brand of Patwin Plastics, manufactures in Linden, NJ."}},{"@type":"Question","name":"Do my prices leave this browser?","acceptedAnswer":{"@type":"Answer","text":"No. The sheet calculates on this device. Nothing is uploaded. A shared link cannot carry your numbers, because this page ignores prices in the web address."}},{"@type":"Question","name":"Which HTS code is the default?","acceptedAnswer":{"@type":"Answer","text":"The default is 3916.20.00.20, rigid and cellular PVC window, door, decking, porch, and railing mouldings and profiles. The base rate in USITC HTS 2026 Revision 24 is 5.8%."}},{"@type":"Question","name":"Why does Mexico show two duty rates?","acceptedAnswer":{"@type":"Answer","text":"USMCA qualifying entries can be 0%. Entries that do not qualify pay the base rate plus 10%. If you choose Mexico (Not Sure), the sheet uses the higher non-USMCA rate. The importer of record has to claim USMCA. The sheet does not assume that claim."}},{"@type":"Question","name":"Are the freight numbers a carrier quote?","acceptedAnswer":{"@type":"Answer","text":"No. Ocean freight, port fees, and inland freight are editable planning estimates. The import side starts from a gateway port. The American Pro side starts from Linden, NJ. Replace any figure with your own quote."}},{"@type":"Question","name":"Why are risk ratings left out of the dollar total?","acceptedAnswer":{"@type":"Answer","text":"Risk is shown as Low, Medium, or High so a judgment call stays visible without being treated as a precise cost. The dollar total includes landed cost, cash and inventory, one time costs, and the small factors bundle."}},{"@type":"Question","name":"How do I send this with a quote request?","acceptedAnswer":{"@type":"Answer","text":"Use Request a Quote or Samples for an empty message. That link does not attach prices. If you check Attach My Comparison Summary and continue, a plain text summary is stored in this browser tab under sessionStorage and pasted into the contact form. It is not placed in the web address. Remove Summary on the contact form clears it."}},{"@type":"Question","name":"Where do the quoted prices come from?","acceptedAnswer":{"@type":"Answer","text":"You type them. The sheet does not start with an American Pro price or an import price, because every distributor and dealer program is different. If you do not have an American Pro quote yet, request one from the contact form."}}]}</script>
 
     <link rel="stylesheet" href="../css/fonts.css" />
     <link rel="stylesheet" href="../css/base.css" />
     <link rel="stylesheet" href="../css/site.css?v=34-contrast" />
-    <link rel="stylesheet" href="../css/tco-calculator.css?v=4" />
+    <link rel="stylesheet" href="../css/tco-calculator.css?v=5" />
 
     <script>
       !function(f,b,e,v,n,t,s)
@@ -84,7 +84,7 @@
             <form class="tco-panel" id="tco-form" autocomplete="off">
               <p class="tco-kicker">Quick Inputs</p>
               <h2>Build the Case</h2>
-              <p class="tco-help" style="margin-bottom: var(--space-5);">Sample planning numbers load with the product line. Replace them with the quote in front of you. The sheet recalculates as you type.</p>
+              <p class="tco-help" style="margin-bottom: var(--space-5);">Type both quoted prices from your own program. This sheet does not start with a price. It recalculates as you type.</p>
 
               <div class="tco-grid">
                 <div class="field is-wide">
@@ -94,7 +94,7 @@
                 <div class="field is-wide">
                   <div class="tco-label">
                     <label for="tco-product">Product Line</label>
-                    <span class="tco-tip-wrap"><button type="button" class="tco-info" aria-label="About product line defaults">(i)</button><span class="tco-tip" role="tooltip">Choosing a product line fills sample weight, length, volume, prices, and tooling. It does not change your HTS code. These are not an American Pro quote.</span></span>
+                    <span class="tco-tip-wrap"><button type="button" class="tco-info" aria-label="About product line defaults">(i)</button><span class="tco-tip" role="tooltip">Choosing a product line fills sample weight, length, and volume. It clears both quoted prices and any tooling amount. It does not change your HTS code. Type the prices from your own quotes.</span></span>
                   </div>
                   <select id="tco-product"></select>
                   <p class="tco-help">Starts on Cellular PVC Mouldings. Decking, porch flooring, and custom are in the list.</p>
@@ -188,26 +188,27 @@
                 <div class="field">
                   <div class="tco-label">
                     <label for="tco-import-price">Import Quoted Price</label>
-                    <span class="tco-tip-wrap"><button type="button" class="tco-info" aria-label="About the sample import price">(i)</button><span class="tco-tip" role="tooltip">This starts as a sample price per linear foot so the sheet can draw. It is not a market price. The quote is treated as FOB unless you change Quote Terms.</span></span>
+                    <span class="tco-tip-wrap"><button type="button" class="tco-info" aria-label="About the import quoted price">(i)</button><span class="tco-tip" role="tooltip">This field starts blank. Type the import price per linear foot from the quote in front of you. The quote is treated as FOB unless you change Quote Terms.</span></span>
                   </div>
-                  <input id="tco-import-price" type="number" min="0" step="0.01" value="0.95" />
-                  <p class="tco-help">Dollars per linear foot.</p>
+                  <input id="tco-import-price" type="number" min="0" step="0.01" placeholder="Enter your quoted price" />
+                  <p class="tco-help">Dollars per linear foot. Leave blank until you have the import quote.</p>
                 </div>
                 <div class="field">
                   <div class="tco-label">
                     <label for="tco-us-price">American Pro Quoted Price</label>
-                    <span class="tco-tip-wrap"><button type="button" class="tco-info" aria-label="About the sample American Pro price">(i)</button><span class="tco-tip" role="tooltip">This starts as a sample price per linear foot. Ask American Pro for the distributor or dealer price that belongs on this line. Manufactured in Linden, NJ.</span></span>
+                    <span class="tco-tip-wrap"><button type="button" class="tco-info" aria-label="About the American Pro quoted price">(i)</button><span class="tco-tip" role="tooltip">This field starts blank. American Pro does not publish a price here, because every distributor and dealer program is different. Type the price from your American Pro quote.</span></span>
                   </div>
-                  <input id="tco-us-price" type="number" min="0" step="0.01" value="1.45" />
-                  <p class="tco-help">Dollars per linear foot, from Linden, NJ.</p>
+                  <input id="tco-us-price" type="number" min="0" step="0.01" placeholder="Enter your quoted price" />
+                  <p class="tco-help">Dollars per linear foot, from your own quote.</p>
+                  <p class="tco-help"><a class="tco-quote-link" id="tco-request-quote" href="./contact.html">Don't have a quote yet? Request an American Pro quote</a></p>
                 </div>
                 <div class="field">
                   <div class="tco-label">
                     <label for="tco-tooling">Tooling / Program Setup</label>
-                    <span class="tco-tip-wrap"><button type="button" class="tco-info" aria-label="About tooling default">(i)</button><span class="tco-tip" role="tooltip">Tooling starts at zero for stock mouldings, decking, and porch flooring. Custom starts with a sample setup cost so you can see amortization. Set it to your quote, or back to zero.</span></span>
+                    <span class="tco-tip-wrap"><button type="button" class="tco-info" aria-label="About tooling default">(i)</button><span class="tco-tip" role="tooltip">Tooling starts blank. Leave it empty when there is no custom tool. If you type an amount, it is spread over the amortization years in Refine Assumptions.</span></span>
                   </div>
-                  <input id="tco-tooling" type="number" min="0" step="1" value="0" />
-                  <p class="tco-help">One time dollars. Leave at zero if there is no custom tool.</p>
+                  <input id="tco-tooling" type="number" min="0" step="1" placeholder="Optional" />
+                  <p class="tco-help">Optional. Leave blank if there is no tooling or setup cost.</p>
                 </div>
                 <div class="field">
                   <div class="tco-label">
@@ -563,12 +564,14 @@
                 <input id="tco-load" type="file" accept="application/json,.json" hidden />
               </div>
               <p class="tco-help" id="tco-load-status" role="status"></p>
+              <p class="tco-help" id="tco-export-note">Enter both quoted prices before you print, save a case file, or attach a summary.</p>
               <p class="tco-help">Print includes the cost sheet. Open any Show Formula row you want on the page. The browser print dialog can save a PDF.</p>
 
               <div class="tco-note no-print" style="margin-top: var(--space-4);">
                 <p><a id="tco-quote-plain" href="./contact.html">Request a Quote or Samples</a></p>
                 <p class="tco-help">This link opens the contact form with no pricing attached. If this tab already held a comparison summary, the link clears it. Nothing is added to the web address.</p>
-                <label class="check" style="margin-top: var(--space-3); max-width: 100%;"><input id="tco-attach" type="checkbox" /><span>Attach My Comparison Summary</span></label>
+                <label class="check" id="tco-attach-label" style="margin-top: var(--space-3); max-width: 100%;"><input id="tco-attach" type="checkbox" /><span>Attach My Comparison Summary</span></label>
+                <p class="tco-help" id="tco-attach-note">Enter both quoted prices before you attach a summary.</p>
                 <p class="tco-help">If this box is checked, the button stores a plain text summary in this browser tab (sessionStorage) and the contact form pastes it into the message. The summary is not put in the web address, and it is not sent anywhere until you submit the quote form yourself. Leave the box unchecked to open a blank message.</p>
                 <div class="tco-actions"><button type="button" class="btn btn--primary" id="tco-quote-go">Open Quote Form</button></div>
               </div>
@@ -592,7 +595,7 @@
           <p>Landed cost includes the quoted merchandise, packaging, ocean or truck freight, merchandise processing fee, harbor maintenance fee, inland freight, insurance, duty, brokerage, and the customs entry allowance. American Pro does not pick up the import duty stack or the port fees. Its freight is a delivery from Linden, NJ to the region you select.</p>
           <p>Cash and inventory sit on top of landed cost. A longer ocean cycle holds more product and ties up cash earlier. A shorter replenishment from Linden, NJ holds less. Tooling, travel, and other one time costs are spread across the years you set. The small factors bundle is a percent of landed cost for damage and claims, purchasing time, and line fill. Risk ratings stay in words, Low, Medium, or High, so they are visible without pretending to be a dollar amount.</p>
           <p>The duty table follows USITC HTS 2026 Revision 24, released December 7, 2026. The default code, 3916.20.00.20, is the rigid and cellular PVC profile heading for window, door, decking, porch, and railing mouldings. China on that code is the 5.8% base plus 25% Section 301 List 2 and 12.5% July 2026 Section 301, or 43.3%. Acrylic profiles use a 6.5% base. Mexico (Not Sure) shows both the 0% USMCA rate and the non-USMCA rate, and it calculates with the higher one until you override it.</p>
-          <p>Every figure that the sheet fills in for you is marked, and every calculated row has Show Formula with the numbers it used. Replace the sample prices before you treat the verdict as yours. Then send the case to your customs broker, and to American Pro if you want a real distributor or dealer quote.</p>
+          <p>Type both quoted prices before you read the verdict. The sheet does not start with a price. Every planning figure that the sheet fills in for you is marked, and every calculated row has Show Formula with the numbers it used. Then send the case to your customs broker, and to American Pro if you want a distributor or dealer quote.</p>
           <div class="tco-links">
             <a href="./mouldings.html">Cellular PVC Mouldings</a>
             <a href="./decking.html">Cellular PVC Decking</a>
@@ -634,8 +637,8 @@
             <p>Use Request a Quote or Samples for an empty message. That link does not attach prices. If you check Attach My Comparison Summary and continue, a plain text summary is stored in this browser tab under sessionStorage and pasted into the contact form. It is not placed in the web address. Remove Summary on the contact form clears it.</p>
           </article>
           <article>
-            <h3>What does the sample price mean?</h3>
-            <p>The prices, weight, and volume that appear when you open the page are sample planning numbers for a product line. They are not an American Pro quote. Replace them with the quote in front of you.</p>
+            <h3>Where do the quoted prices come from?</h3>
+            <p>You type them. The sheet does not start with an American Pro price or an import price, because every distributor and dealer program is different. If you do not have an American Pro quote yet, request one from the contact form.</p>
           </article>
         </div>
       </section>
@@ -645,8 +648,8 @@
     <script src="./_partials.js?v=13-follow"></script>
     <script src="../js/geo-banner.js?v=2" defer></script>
     <script src="../js/site.js?v=7" defer></script>
-    <script src="../js/tco-engine.js?v=1" defer></script>
-    <script src="../js/tco-calculator.js?v=2" defer></script>
+    <script src="../js/tco-engine.js?v=2" defer></script>
+    <script src="../js/tco-calculator.js?v=3" defer></script>
     <script src="../js/track.js?v=1" defer></script>
     <noscript><p class="container" style="padding: 1rem;">This calculator runs in the browser. Enable JavaScript to use the sheet. The guide and questions above stay readable without it.</p></noscript>
   </body>

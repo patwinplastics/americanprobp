@@ -126,40 +126,28 @@
       weightPerFootLb: 0.42,
       pieceLengthFt: 16,
       annualVolume: 100000,
-      volumeMode: 'lf',
-      importPricePerLf: 0.95,
-      usPricePerLf: 1.45,
-      toolingCost: 0
+      volumeMode: 'lf'
     },
     decking: {
       label: 'Cellular PVC Decking',
       weightPerFootLb: 1.85,
       pieceLengthFt: 16,
       annualVolume: 60000,
-      volumeMode: 'lf',
-      importPricePerLf: 2.10,
-      usPricePerLf: 3.05,
-      toolingCost: 0
+      volumeMode: 'lf'
     },
     porch: {
       label: 'Cellular PVC Porch Flooring',
       weightPerFootLb: 1.55,
       pieceLengthFt: 12,
       annualVolume: 40000,
-      volumeMode: 'lf',
-      importPricePerLf: 1.85,
-      usPricePerLf: 2.75,
-      toolingCost: 0
+      volumeMode: 'lf'
     },
     custom: {
       label: 'Custom',
       weightPerFootLb: 0.60,
       pieceLengthFt: 16,
       annualVolume: 25000,
-      volumeMode: 'lf',
-      importPricePerLf: 1.25,
-      usPricePerLf: 1.90,
-      toolingCost: 15000
+      volumeMode: 'lf'
     }
   };
 
@@ -326,9 +314,9 @@
       annualVolume: preset.annualVolume,
       pieceLengthFt: preset.pieceLengthFt,
       weightPerFootLb: preset.weightPerFootLb,
-      importPricePerLf: preset.importPricePerLf,
-      usPricePerLf: preset.usPricePerLf,
-      toolingCost: preset.toolingCost,
+      importPricePerLf: null,
+      usPricePerLf: null,
+      toolingCost: 0,
       toolingYears: 3,
       toolingSide: 'import',
       onetimeYears: 3,
@@ -383,9 +371,9 @@
     next.pieceLengthFt = preset.pieceLengthFt;
     next.annualVolume = preset.annualVolume;
     next.volumeMode = preset.volumeMode;
-    next.importPricePerLf = preset.importPricePerLf;
-    next.usPricePerLf = preset.usPricePerLf;
-    next.toolingCost = preset.toolingCost;
+    next.importPricePerLf = null;
+    next.usPricePerLf = null;
+    next.toolingCost = 0;
     return next;
   }
 
@@ -412,8 +400,8 @@
     if ([8, 12, 16, 20].indexOf(input.pieceLengthFt) === -1) input.pieceLengthFt = 16;
     input.annualVolume = num(input.annualVolume, 0);
     input.weightPerFootLb = num(input.weightPerFootLb, 0);
-    input.importPricePerLf = num(input.importPricePerLf, 0);
-    input.usPricePerLf = num(input.usPricePerLf, 0);
+    input.importPricePerLf = optionalNumber(input.importPricePerLf);
+    input.usPricePerLf = optionalNumber(input.usPricePerLf);
     input.toolingCost = num(input.toolingCost, 0);
     input.toolingYears = Math.max(1, num(input.toolingYears, 3));
     input.onetimeYears = Math.max(1, num(input.onetimeYears, 3));
@@ -594,6 +582,9 @@
 
   function calculate(raw) {
     var input = normalize(raw);
+    if (input.importPricePerLf === null || input.usPricePerLf === null) {
+      return { ok: true, needsQuotes: true, input: input, tariff: tariffFor(input) };
+    }
     if (input.annualVolume < 0 || input.weightPerFootLb < 0 || input.importPricePerLf < 0 || input.usPricePerLf < 0) {
       return { ok: false, error: 'Volume, weight, and prices need to be zero or greater.' };
     }
@@ -907,7 +898,7 @@
   }
 
   function buildSummary(result) {
-    if (!result || !result.ok) return '';
+    if (!result || !result.ok || result.needsQuotes) return '';
     var input = result.input;
     var product = PRODUCT_PRESETS[input.productLine];
     var origin = findById(ORIGINS, input.origin);

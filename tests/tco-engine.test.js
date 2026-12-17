@@ -133,6 +133,8 @@ test('container shipments and MOQ warning', function () {
   assert.equal(tco.belowContainerMinimum(24000, '40'), false);
   assert.equal(tco.planImportShipments(10000, 'lcl'), 3);
   const heavy = tco.calculate(Object.assign(tco.defaultInputs(), {
+    importPricePerLf: 1,
+    usPricePerLf: 1,
     annualVolume: 40000,
     weightPerFootLb: 1,
     containerMode: '40',
@@ -146,6 +148,8 @@ test('container shipments and MOQ warning', function () {
   assert.equal(heavy.logistics.oceanAnnual, 7600);
   assert.equal(heavy.logistics.moqWarning, false);
   const light = tco.calculate(Object.assign(tco.defaultInputs(), {
+    importPricePerLf: 1,
+    usPricePerLf: 1,
     annualVolume: 10000,
     weightPerFootLb: 1,
     containerMode: '40',
@@ -226,6 +230,7 @@ test('Mexico truck has no harbor fee and USMCA duty is zero', function () {
     annualVolume: 10000,
     weightPerFootLb: 1,
     importPricePerLf: 1,
+    usPricePerLf: 1,
     packagingPerLfImport: 0,
     shipmentsPerYearImport: 1,
     oceanFreightPerContainer: null,
@@ -335,8 +340,53 @@ test('negative inputs fail and American Pro savings is import minus domestic', f
   assert.ok(result.savingsAnnual > 0);
 });
 
+test('blank quoted prices do not invent a comparison or a price', function () {
+  const defaults = tco.defaultInputs();
+  assert.equal(defaults.importPricePerLf, null);
+  assert.equal(defaults.usPricePerLf, null);
+  assert.equal(defaults.toolingCost, 0);
+  Object.keys(tco.PRODUCT_PRESETS).forEach(function (key) {
+    assert.equal(tco.PRODUCT_PRESETS[key].importPricePerLf, undefined);
+    assert.equal(tco.PRODUCT_PRESETS[key].usPricePerLf, undefined);
+    assert.equal(tco.PRODUCT_PRESETS[key].toolingCost, undefined);
+  });
+  const blank = tco.calculate(defaults);
+  assert.equal(blank.ok, true);
+  assert.equal(blank.needsQuotes, true);
+  assert.equal(blank.importTco, undefined);
+  assert.equal(blank.usTco, undefined);
+  assert.equal(blank.rows, undefined);
+  assert.equal(blank.tariff.appliedPct, 43.3);
+  assert.equal(blank.tariff.htsId, '3916.20.00.20');
+  assert.equal(tco.buildSummary(blank), '');
+  const importOnly = tco.calculate(Object.assign({}, defaults, { importPricePerLf: 1 }));
+  assert.equal(importOnly.needsQuotes, true);
+  const domesticOnly = tco.calculate(Object.assign({}, defaults, { usPricePerLf: 2 }));
+  assert.equal(domesticOnly.needsQuotes, true);
+  const switched = tco.applyProductPreset({
+    importPricePerLf: 4,
+    usPricePerLf: 5,
+    toolingCost: 9000,
+    productLine: 'mouldings'
+  }, 'custom');
+  assert.equal(switched.importPricePerLf, null);
+  assert.equal(switched.usPricePerLf, null);
+  assert.equal(switched.toolingCost, 0);
+  assert.equal(switched.productLine, 'custom');
+  const saved = tco.serializeCase(defaults);
+  assert.equal(saved.inputs.importPricePerLf, null);
+  assert.equal(saved.inputs.usPricePerLf, null);
+  const loaded = tco.parseCase(JSON.stringify(saved));
+  assert.equal(loaded.ok, true);
+  assert.equal(loaded.inputs.importPricePerLf, null);
+  assert.equal(tco.calculate(loaded.inputs).needsQuotes, true);
+  const typedZero = tco.calculate(quiet({ importPricePerLf: 0, usPricePerLf: 0, dutyOverridePct: 0 }));
+  assert.equal(typedZero.needsQuotes, undefined);
+  assert.equal(typedZero.ok, true);
+});
+
 test('every money row carries a formula for both sides', function () {
-  const result = tco.calculate(tco.defaultInputs());
+  const result = tco.calculate(Object.assign(tco.defaultInputs(), { importPricePerLf: 1, usPricePerLf: 2 }));
   result.rows.forEach(function (item) {
     assert.equal(typeof item.import.formula, 'string');
     assert.equal(typeof item.us.formula, 'string');

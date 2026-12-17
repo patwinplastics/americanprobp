@@ -9,7 +9,7 @@
   var engine = window.AmericanProTco;
   if (!engine) return;
 
-  var STORAGE_KEY = 'ap_tco_case_v1';
+  var STORAGE_KEY = 'ap_tco_case_v2';
   var SUMMARY_KEY = 'ap_tco_summary_v1';
   var silent = 0;
   var lastResult = null;
@@ -163,7 +163,7 @@
     setValue('tco-weight', input.weightPerFootLb);
     setValue('tco-import-price', input.importPricePerLf);
     setValue('tco-us-price', input.usPricePerLf);
-    setValue('tco-tooling', input.toolingCost);
+    setValue('tco-tooling', input.toolingCost ? input.toolingCost : '');
     setValue('tco-tool-years', input.toolingYears);
     setValue('tco-tool-side', input.toolingSide);
     setValue('tco-onetime-years', input.onetimeYears);
@@ -367,19 +367,83 @@
     $('tco-table').innerHTML = table;
   }
 
+  function quotesReady() {
+    return !!(lastResult && lastResult.ok && !lastResult.needsQuotes && lastResult.rows);
+  }
+
+  function syncActions() {
+    var ready = quotesReady();
+    $('tco-print').disabled = !ready;
+    $('tco-save').disabled = !ready;
+    $('tco-attach').disabled = !ready;
+    if (!ready) $('tco-attach').checked = false;
+    var label = $('tco-attach-label');
+    if (label) label.classList.toggle('is-disabled', !ready);
+    var note = $('tco-export-note');
+    if (note) note.hidden = ready;
+    var attachNote = $('tco-attach-note');
+    if (attachNote) attachNote.hidden = ready;
+  }
+
+  function renderEmpty(result) {
+    var tariff = result.tariff;
+    var layerText = tariff.layers.length
+      ? tariff.layers.map(function (layer) {
+        return layer.pct + '%' + (layer.code ? ' (' + layer.code + ')' : '');
+      }).join(' + ')
+      : 'no additional layer';
+    var preview = '<div class="tco-tariff-preview"><p class="tco-kicker">Tariff Preview</p>' +
+      '<p><strong>' + esc(tariff.htsId) + '</strong>. ' + esc(tariff.htsName) + '</p>' +
+      '<p>Total duty ' + tariff.appliedPct.toFixed(1) + '% ' + (tariff.overridden ? '(override)' : '(table rate)') + '. Base ' + tariff.basePct.toFixed(1) + '% + ' + esc(layerText) + '.</p></div>';
+    var message = '<div class="tco-empty"><h3>Enter Both Quotes</h3><p>Enter your import quote and your American Pro quote above to calculate your comparison.</p></div>';
+    $('tco-summary').innerHTML = preview + message;
+    $('tco-table').innerHTML = message;
+  }
+
   function render() {
     syncVisibility();
     var reopen = openRowIds();
-    var result = engine.calculate(readInputs());
-    lastResult = result.ok ? result : null;
+    var raw = readInputs();
+    var priced = raw.importPricePerLf !== '' && raw.importPricePerLf !== null &&
+      raw.usPricePerLf !== '' && raw.usPricePerLf !== null;
+    if (!priced) {
+      var preview = engine.calculate(Object.assign({}, raw, { importPricePerLf: 0, usPricePerLf: 0 }));
+      if (!preview.ok) {
+        lastResult = null;
+        $('tco-summary').innerHTML = '<p class="tco-error">' + esc(preview.error) + '</p>';
+        $('tco-table').innerHTML = '';
+        syncActions();
+        return;
+      }
+      syncBadges(preview);
+      mexicoCopy(preview);
+      renderEmpty(preview);
+      lastResult = { ok: true, needsQuotes: true, tariff: preview.tariff };
+      syncActions();
+      persist();
+      return;
+    }
+    var result = engine.calculate(raw);
+    lastResult = result.ok && !result.needsQuotes ? result : null;
     if (!result.ok) {
       $('tco-summary').innerHTML = '<p class="tco-error">' + esc(result.error) + '</p>';
       $('tco-table').innerHTML = '';
+      syncActions();
+      return;
+    }
+    if (result.needsQuotes) {
+      syncBadges(engine.calculate(Object.assign({}, raw, { importPricePerLf: 0, usPricePerLf: 0 })));
+      mexicoCopy(result);
+      renderEmpty(result);
+      lastResult = result;
+      syncActions();
+      persist();
       return;
     }
     syncBadges(result);
     mexicoCopy(result);
     renderSheet(result, reopen);
+    syncActions();
     persist();
   }
 
@@ -472,8 +536,13 @@
       $('tco-remember').checked = false;
       $('tco-resumed').hidden = true;
     });
-    $('tco-print').addEventListener('click', function () { track('print'); window.print(); });
+    $('tco-print').addEventListener('click', function () {
+      if (!quotesReady()) return;
+      track('print');
+      window.print();
+    });
     $('tco-save').addEventListener('click', function () {
+      if (!quotesReady()) return;
       track('save');
       var file = engine.serializeCase(readInputs());
       file.dirty = dirty;
@@ -509,8 +578,15 @@
       track('quote_plain');
       try { sessionStorage.removeItem(SUMMARY_KEY); } catch (err) { /* ignore */ }
     });
+    var requestLink = $('tco-request-quote');
+    if (requestLink) {
+      requestLink.addEventListener('click', function () {
+        track('quote_plain');
+        try { sessionStorage.removeItem(SUMMARY_KEY); } catch (err) { /* ignore */ }
+      });
+    }
     $('tco-quote-go').addEventListener('click', function () {
-      var attach = $('tco-attach').checked && lastResult;
+      var attach = quotesReady() && $('tco-attach').checked && lastResult && !lastResult.needsQuotes;
       try {
         if (attach) {
           sessionStorage.setItem(SUMMARY_KEY, engine.buildSummary(lastResult));
