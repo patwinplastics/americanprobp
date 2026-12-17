@@ -28,7 +28,7 @@ PRODUCT = {
     "pages/decking-profiles.html", "pages/custom-historic-profiles.html",
 }
 LEGAL = {"pages/privacy-policy.html", "pages/terms-and-conditions.html"}
-TOOLS = {"pages/calculator.html", "pages/dealers.html", "pages/contact.html", "pages/resources.html",
+TOOLS = {"pages/calculator.html", "pages/us-vs-import-tco-calculator.html", "pages/dealers.html", "pages/contact.html", "pages/resources.html",
          "pages/for-the-pros.html", "pages/inspiration.html", "pages/events.html", "lookbook/index.html"}
 
 BODY_LIMIT = 2400

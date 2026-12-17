@@ -1609,6 +1609,19 @@ html.reveal-ready [data-reveal].is-visible {
   max-width: 56ch;
 }
 
+.trade-tco-note {
+  background: var(--color-surface);
+  border: 1px solid var(--color-divider);
+  border-left: 3px solid var(--color-accent);
+  border-radius: var(--radius-md);
+  padding: var(--space-4) var(--space-5);
+  margin-bottom: var(--space-8);
+  max-width: 72ch;
+}
+.trade-tco-note p { margin: 0; color: var(--color-text); font-size: var(--text-sm); }
+.trade-tco-note a { color: var(--color-accent); font-weight: 700; border-bottom: 1px solid currentColor; }
+.trade-tco-band { padding-block: var(--space-6) 0; }
+
 /* ============================================================
    TRUEGRAIN DECK FEATURE SECTION (homepage flagship moment)
    ============================================================ */

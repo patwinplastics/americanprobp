@@ -1,0 +1,312 @@
+/* US vs. Import TCO calculator. Uses the site tokens in base.css. */
+
+.tco-banner h1 { max-width: 22ch; }
+.tco-banner p { max-width: 62ch; }
+
+.tco-privacy,
+.tco-note,
+.tco-warn,
+.tco-mexico,
+.tco-stamp {
+  border-radius: var(--radius-md);
+  padding: var(--space-4) var(--space-5);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+.tco-privacy {
+  background: var(--color-surface);
+  border: 1px dashed var(--color-border);
+  margin-bottom: var(--space-5);
+}
+.tco-note { background: var(--color-surface-2); border: 1px solid var(--color-divider); }
+.tco-warn { background: #fff6e8; border: 1px solid #e6c48a; margin-bottom: var(--space-4); }
+.tco-mexico { background: var(--color-accent-soft); border: 1px solid #f0c9ce; margin-top: var(--space-3); }
+.tco-stamp {
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-divider);
+  margin-top: var(--space-4);
+  color: var(--color-text-muted);
+}
+
+.tco-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.15fr);
+  gap: clamp(var(--space-6), 3vw, var(--space-10));
+  align-items: start;
+}
+@media (max-width: 980px) {
+  .tco-layout { grid-template-columns: 1fr; }
+}
+
+.tco-panel {
+  background: var(--color-surface);
+  border: 1px solid var(--color-divider);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: clamp(var(--space-5), 3vw, var(--space-8));
+  min-width: 0;
+}
+#tco-table-card { margin-top: var(--space-6); }
+.tco-panel h2 {
+  font-size: var(--text-xl);
+  margin-bottom: var(--space-2);
+}
+.tco-kicker {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: var(--space-2);
+}
+
+.tco-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+.tco-grid .is-wide { grid-column: 1 / -1; }
+@media (max-width: 640px) {
+  .tco-grid { grid-template-columns: 1fr; }
+}
+
+.tco-label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: var(--space-2);
+}
+.tco-label label { margin-bottom: 0; }
+.tco-help {
+  margin-top: 0.35rem;
+  font-size: var(--text-xs);
+  line-height: 1.45;
+  color: var(--color-text-muted);
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 400;
+}
+.tco-help + .tco-help { margin-top: 0.25rem; }
+
+.tco-tip-wrap { position: relative; display: inline-flex; flex: none; }
+.tco-layout { overflow-x: clip; }
+.tco-info {
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-primary);
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.tco-info:hover,
+.tco-info:focus-visible { border-color: var(--color-primary); background: var(--color-surface-2); }
+.tco-tip {
+  position: absolute;
+  z-index: 6;
+  left: 0;
+  top: calc(100% + 0.4rem);
+  width: min(280px, 72vw);
+  padding: 0.65rem 0.75rem;
+  border-radius: var(--radius-md);
+  background: var(--color-primary);
+  color: var(--color-text-inverse);
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 500;
+  line-height: 1.45;
+  letter-spacing: 0;
+  text-transform: none;
+  box-shadow: var(--shadow-md);
+  opacity: 0;
+  pointer-events: none;
+}
+.tco-tip-wrap:hover .tco-tip,
+.tco-tip-wrap:focus-within .tco-tip { opacity: 1; }
+@media (max-width: 700px) {
+  .tco-label { flex-wrap: wrap; }
+  .tco-tip-wrap { position: static; }
+  .tco-tip {
+    position: static;
+    display: none;
+    width: 100%;
+    margin-top: 0.35rem;
+    opacity: 1;
+    pointer-events: auto;
+    box-shadow: none;
+  }
+  .tco-tip-wrap:hover .tco-tip,
+  .tco-tip-wrap:focus-within .tco-tip { display: block; }
+}
+
+.tco-pills { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; }
+.tco-pill {
+  display: inline-flex;
+  align-items: center;
+  border-radius: var(--radius-full);
+  padding: 0.15rem 0.55rem;
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.tco-pill.is-auto { background: var(--color-surface-offset); color: var(--color-text-muted); }
+
+.tco-toggle { display: flex; gap: 0.5rem; }
+.tco-panel .tco-toggle label,
+.tco-toggle label {
+  flex: 1;
+  margin: 0;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-text);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 0.7rem 0.8rem;
+  background: var(--color-surface-2);
+  cursor: pointer;
+}
+.tco-toggle input { margin-right: 0.35rem; }
+.tco-toggle label:has(input:checked) {
+  border-color: var(--color-primary);
+  background: #fff;
+}
+
+.tco-actions, .tco-export {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: var(--space-4);
+}
+.tco-actions .btn, .tco-export .btn { white-space: normal; }
+
+.tco-drawer {
+  margin-top: var(--space-5);
+  border-top: 1px solid var(--color-divider);
+  padding-top: var(--space-4);
+}
+.tco-drawer > summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--color-primary);
+  font-size: var(--text-base);
+}
+.tco-drawer-body { margin-top: var(--space-4); display: grid; gap: var(--space-5); }
+.tco-subhead {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.tco-sheet-head { margin-bottom: var(--space-5); }
+.tco-verdict { border-radius: var(--radius-lg); padding: var(--space-5); border: 1px solid var(--color-divider); background: var(--color-surface-2); margin: var(--space-4) 0; }
+.tco-verdict.is-us { background: #f3f7f4; border-color: #b7d2bf; }
+.tco-verdict.is-import { background: var(--color-accent-soft); border-color: #f0c9ce; }
+.tco-verdict h3 { font-size: var(--text-lg); margin-bottom: var(--space-2); }
+.tco-verdict p { color: var(--color-text); }
+
+.tco-bars { display: grid; gap: 0.85rem; margin: var(--space-4) 0 var(--space-5); }
+.tco-bar-row { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr) auto; gap: 0.75rem; align-items: center; }
+.tco-bar-name { font-size: var(--text-sm); font-weight: 700; }
+.tco-bar-track { background: var(--color-surface-offset); border-radius: var(--radius-full); overflow: hidden; height: 1.35rem; }
+.tco-bar { display: flex; height: 100%; width: 0; }
+.tco-bar i { display: block; height: 100%; }
+.tco-bar .is-landed { background: var(--color-primary); }
+.tco-bar .is-cash { background: #3d6f8f; }
+.tco-bar .is-small { background: var(--color-accent); }
+.tco-bar-total { font-variant-numeric: tabular-nums; font-weight: 700; font-size: var(--text-sm); }
+.tco-legend { display: flex; flex-wrap: wrap; gap: 0.8rem 1.2rem; font-size: var(--text-xs); color: var(--color-text-muted); }
+.tco-legend span { display: inline-flex; align-items: center; gap: 0.35rem; }
+.tco-swatch { width: 0.75rem; height: 0.75rem; border-radius: 2px; display: inline-block; }
+.tco-swatch.is-landed { background: var(--color-primary); }
+.tco-swatch.is-cash { background: #3d6f8f; }
+.tco-swatch.is-small { background: var(--color-accent); }
+@media (max-width: 640px) {
+  .tco-bar-row { grid-template-columns: 1fr; gap: 0.3rem; }
+}
+
+.tco-table-wrap { overflow-x: auto; margin-top: var(--space-4); }
+.tco-table { width: 100%; border-collapse: collapse; min-width: 920px; table-layout: fixed; }
+.tco-table th, .tco-table td {
+  padding: 0.75rem 0.55rem;
+  border-bottom: 1px solid var(--color-divider);
+  vertical-align: top;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-size: var(--text-sm);
+}
+.tco-table thead th {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  font-weight: 700;
+  white-space: nowrap;
+}
+.tco-table th[scope="row"] { text-align: left; font-weight: 600; width: 30%; }
+.tco-group td {
+  text-align: left;
+  background: var(--color-surface-2);
+  font-weight: 700;
+  color: var(--color-primary);
+  letter-spacing: 0.02em;
+}
+.tco-subtotal th, .tco-subtotal td { background: var(--color-surface-offset); font-weight: 700; }
+.tco-total th, .tco-total td { background: var(--color-primary); color: #fff; font-weight: 700; }
+.tco-rating { text-align: center; font-weight: 700; letter-spacing: 0.04em; }
+.tco-formula { margin-top: 0.4rem; }
+.tco-formula summary { cursor: pointer; color: var(--color-accent); font-weight: 700; font-size: 0.78rem; text-align: left; }
+.tco-formula p { margin-top: 0.35rem; font-size: 0.78rem; line-height: 1.45; color: var(--color-text-muted); text-align: left; font-weight: 400; overflow-wrap: anywhere; }
+.tco-total .tco-formula summary, .tco-total .tco-formula p { color: #fff; }
+.tco-error { color: var(--color-accent); font-weight: 600; }
+
+.tco-guide { display: grid; gap: var(--space-4); }
+.tco-guide h2, .tco-faq h2 { margin-bottom: var(--space-3); }
+.tco-guide p, .tco-faq p { color: var(--color-text-muted); }
+.tco-faq { display: grid; gap: var(--space-5); }
+.tco-faq article h3 { font-size: var(--text-lg); margin-bottom: var(--space-2); }
+.tco-links { display: flex; flex-wrap: wrap; gap: 0.6rem 1rem; margin-top: var(--space-4); }
+.tco-links a { color: var(--color-accent); font-weight: 700; border-bottom: 1px solid currentColor; }
+
+.tco-attach-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-accent-soft);
+  border-radius: var(--radius-md);
+}
+.tco-attach-banner p { margin: 0; font-size: var(--text-sm); color: var(--color-text); max-width: none; }
+
+@media print {
+  .site-header, .site-footer, .mobile-menu, .mega-panel, .mega-backdrop,
+  .no-print, .tco-tip, .menu-toggle, .tco-actions, .tco-export { display: none !important; }
+  body { background: #fff !important; }
+  .page-banner { background: #fff !important; color: #000 !important; padding: 0 0 1rem !important; }
+  .page-banner h1, .page-banner p, .page-banner .eyebrow { color: #000 !important; }
+  .tco-layout { display: block; }
+  .tco-panel { box-shadow: none; break-inside: avoid; }
+  .tco-table { min-width: 0; font-size: 10px; }
+  .tco-total th, .tco-total td { background: #fff !important; color: #000 !important; }
+  a { color: #000 !important; }
+}

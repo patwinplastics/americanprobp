@@ -219,6 +219,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://americanprobp.com/pages/calculator.html" />
   </url>
   <url>
+    <loc>https://americanprobp.com/pages/us-vs-import-tco-calculator.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://americanprobp.com/pages/us-vs-import-tco-calculator.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://americanprobp.com/pages/us-vs-import-tco-calculator.html" />
+  </url>
+  <url>
     <loc>https://americanprobp.com/pages/about.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>

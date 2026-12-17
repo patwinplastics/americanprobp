@@ -22,6 +22,11 @@ jobs:
           node --check js/profile-engine.js
           node --check js/profile-account.js
           node --check js/designer-admin.js
+          node --check js/tco-engine.js
+          node --check js/tco-calculator.js
+          node --check js/tco-quote-handoff.js
+      - name: Test the TCO calculator
+        run: node --test tests/tco-engine.test.js
       - name: Validate full-line moulding catalog
         run: python3 tests/check_mouldings.py
       - name: Check whitespace

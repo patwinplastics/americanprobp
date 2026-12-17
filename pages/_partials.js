@@ -150,6 +150,7 @@
         <li><a href="https://deckbuilder.americanprobp.com/" target="_blank" rel="noopener">Deck Visualizer <span aria-hidden="true">↗</span></a></li>
         <li><a href="${B}pages/inspiration.html">Inspiration</a></li>
         <li><a href="${B}pages/resources.html">Resource Center</a></li>
+        <li><a href="${B}pages/us-vs-import-tco-calculator.html">US vs. Import TCO Calculator</a></li>
         <li><a href="${B}pages/for-the-pros.html">For the Pros</a></li>
         <li><a href="${B}pages/dealers.html">Where to Buy</a></li>
         <li><a href="${B}pages/blog/index.html">Blog</a></li>
@@ -223,6 +224,7 @@
           <h4>For the Pros</h4>
           <ul>
             <li><a href="${B}pages/for-the-pros.html">Trade &amp; Project Support</a></li>
+            <li><a href="${B}pages/us-vs-import-tco-calculator.html">US vs. Import TCO Calculator</a></li>
             <li><a href="${B}pages/resources.html">Resource Center</a></li>
             <li><a href="${B}pages/resources.html?type=installation#library">Installation &amp; Fastening</a></li>
             <li><a href="${B}pages/resources.html?type=technical#library">Specifications &amp; Testing</a></li>
