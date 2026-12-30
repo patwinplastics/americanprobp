@@ -53,7 +53,7 @@
 
     <link rel="stylesheet" href="./css/base.css" />
     <link rel="stylesheet" href="./css/site.css?v=34-contrast" />
-    <link rel="stylesheet" href="./css/home-hero.css?v=3" />
+    <link rel="stylesheet" href="./css/home-hero.css?v=4" />
     <link rel="stylesheet" href="./css/house-hero.css?v=11" />
     <link rel="stylesheet" href="./css/home-mobile.css?v=6" />
 
@@ -539,19 +539,23 @@
           </div>
         </section>
         <aside class="home-sell-proof" aria-label="Reasons to choose American Pro">
-          <div class="container home-sell-proof__grid">
-            <div class="home-sell-proof__item">
-              <span class="home-sell-proof__value">25 Year Residential Warranty</span>
-            </div>
-            <div class="home-sell-proof__item">
-              <span class="home-sell-proof__value">Made in America Since 1971</span>
-            </div>
-            <div class="home-sell-proof__item">
-              <span class="home-sell-proof__value">Free Samples</span>
-            </div>
-            <div class="home-sell-proof__item">
-              <span class="home-sell-proof__value"><a href="tel:18774426776">Call <span class="phone">1-877-442-6776</span></a></span>
-            </div>
+          <div class="container">
+            <ul class="home-sell-proof__grid">
+              <li class="home-sell-proof__item">
+                <span class="home-sell-proof__kicker">Warranty</span>
+                <span class="home-sell-proof__value">25 Year Residential Warranty</span>
+              </li>
+              <li class="home-sell-proof__item">
+                <span class="home-sell-proof__kicker">Made in America</span>
+                <span class="home-sell-proof__value">Since 1971</span>
+              </li>
+              <li class="home-sell-proof__item home-sell-proof__item--call">
+                <a class="home-sell-proof__call" href="tel:18774426776">
+                  <span class="home-sell-proof__kicker">Call</span>
+                  <span class="home-sell-proof__value phone">1-877-442-6776</span>
+                </a>
+              </li>
+            </ul>
           </div>
         </aside>
         <section class="home-sell-tiles" aria-label="Porch Flooring, TrueGrain Deck, and Mouldings">
